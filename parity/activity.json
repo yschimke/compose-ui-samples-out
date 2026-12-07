@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T06:54:47.302Z",
+  "generatedAt": "2026-12-07T06:57:48.257Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ui-samples",
@@ -18,62 +18,6 @@
         "sha": "61b311951bcf4a3abe515e259d3efea18bd12863",
         "subject": "fix: patch sample backgrounds, interactive state, and sizes (#5)",
         "at": "2026-11-07T11:40:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4706c2a6861879fbc61bb7fdb9c5c43adc50a5ed",
-        "subject": "feat: publish the custom-font Android samples, on compose-ai-tools 2.87.0 (#4)",
-        "at": "2026-11-06T22:17:05Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "512aec1b64c75149d76424a85191a8b96661cd31",
-        "subject": "feat: publish a live bundle, and seed the random samples on Android too (#3)",
-        "at": "2026-11-06T21:02:37Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0c3fe627d60c8f31f0f62052b89543ba2f6c096d",
-        "subject": "fix: let the catalog publish past the semantics gate (#2)",
-        "at": "2026-11-06T18:34:04Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0993be46a7aca12d79d09b881016479edfa4c087",
-        "subject": "fix: withhold the previews that fail the first catalog publish (#1)",
-        "at": "2026-11-06T12:00:29Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "20a0cd4fa9c81cc728817b545471879aa33caa44",
-        "subject": "ci: add the PR title and agent attribution checks the repo policy requires",
-        "at": "2026-11-06T10:39:54Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "79397d6640414ad857cef12b30d387289e9df328",
-        "subject": "feat: add an Android render lane from the AndroidX snapshot sample artifacts",
-        "at": "2026-11-06T10:37:56Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e556fa2ec4fa1923593be9cba3dd2f8b964692d7",
-        "subject": "feat: publish the AndroidX Compose samples (all but material3) as one catalog",
-        "at": "2026-11-06T08:36:12Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
