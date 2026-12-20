@@ -5396,7 +5396,7 @@
     "functionName": "BackdropScaffoldSamplePreview",
     "module": "catalog",
     "renderBasename": "BackdropScaffoldSamplePreview-c343a7c9.png",
-    "sha256": "ff6f987b41cbadb7d8971702fa1f28f042b794b618aff284f2acf988ea1deda1",
+    "sha256": "fa709a02fbf3c0d143aefb626addbca5c9f2d2f7dd77d2ec6ce915aa70cae690",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.BaselineShiftAnnotatedStringSamplePreview": {
@@ -5612,7 +5612,7 @@
     "functionName": "BottomDrawerSamplePreview",
     "module": "catalog",
     "renderBasename": "BottomDrawerSamplePreview-6ce81bd4.png",
-    "sha256": "fd67280382cc6f0afab4b467c23e2a2eaf350f847dd9c5d9a7f349a577c0cfc5",
+    "sha256": "66ef50695895cfa1890d980014fcca4ce4c4026690e834d5a9715b21f1645554",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.BottomNavigationItemWithBadgePreview": {
@@ -5644,7 +5644,7 @@
     "functionName": "BottomSheetScaffoldSamplePreview",
     "module": "catalog",
     "renderBasename": "BottomSheetScaffoldSamplePreview-f5384581.png",
-    "sha256": "fce91d4e39768882abaec7f709ff1fe966f86153f42600a82c164860cedbd837",
+    "sha256": "cb4f3c41d0989b868ad7e8b01fcf1601d167538951b405a870d428ec3b7811f3",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.BottomSheetScaffoldWithDrawerSamplePreview": {
@@ -5652,7 +5652,7 @@
     "functionName": "BottomSheetScaffoldWithDrawerSamplePreview",
     "module": "catalog",
     "renderBasename": "BottomSheetScaffoldWithDrawerSamplePreview-ab5264a9.png",
-    "sha256": "b84b8209756475a3a38973a0b1388fba1f8768af387025327b7f410ac74f6a00",
+    "sha256": "8974384ff0195e4e460b02015b3d291a27c15469f355c363b8914ae88a1cc120",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.BoxWithConstraintsSamplePreview": {
@@ -5684,7 +5684,7 @@
     "functionName": "ButtonSamplePreview",
     "module": "catalog",
     "renderBasename": "ButtonSamplePreview-da0b7040.png",
-    "sha256": "fdc1f19d1765b1a4c02e0f037755e55271f81e8d777516704a32c48160da7f73",
+    "sha256": "d683596a0ece890b96366bdec64251827fdfcfbcfd8d6dd7688a431330c26764",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ButtonWithIconSamplePreview": {
@@ -5692,7 +5692,7 @@
     "functionName": "ButtonWithIconSamplePreview",
     "module": "catalog",
     "renderBasename": "ButtonWithIconSamplePreview-381a7df6.png",
-    "sha256": "551db440262e74035d96fd1b5c7932a272733a5778be9da153b66c938b4e22dd",
+    "sha256": "d747a45df358b79f440597082eea39f3cf05c275db21c9d20ac09a88e9f1c31c",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CalculateCentroidSizePreview": {
@@ -5772,7 +5772,7 @@
     "functionName": "CardSamplePreview",
     "module": "catalog",
     "renderBasename": "CardSamplePreview-72a750bc.png",
-    "sha256": "debb9792ea95a412bced0e592792c3f9687502b43a72fda1dfbb74e422349e3a",
+    "sha256": "3e8a4f1c65530583a5c77b1dbb53be8c62f4a75e3e5112e25dc1cc82eeeff039",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ChangeOpacityPreview": {
@@ -5844,7 +5844,7 @@
     "functionName": "ClickableCardSamplePreview",
     "module": "catalog",
     "renderBasename": "ClickableCardSamplePreview-cc1376b5.png",
-    "sha256": "7c47778e0552c9d3ac8486816bb50b09f9ce1deb8c12120d3eac3df8ba5e0580",
+    "sha256": "1e25fe7ec97ca63b2a0e5cca9735bd9e1d67867ef1782a7af637a2bf3f901b1a",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ClickableListItemsPreview": {
@@ -5852,7 +5852,7 @@
     "functionName": "ClickableListItemsPreview",
     "module": "catalog",
     "renderBasename": "ClickableListItemsPreview-4347a333.png",
-    "sha256": "2761ac0f40adac4a3611f689474530a4af85e2205e605ea549cef825626377be",
+    "sha256": "5136f4f8d5054893a6f222c79147762888b55943a91a8b917d5ff4a7ff999084",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ClickableSamplePreview": {
@@ -6039,20 +6039,20 @@
     "sha256": "a19fd251aeb02bf290ea975c0378fec27ff675cd2f55d1346a0de6d141680456",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
-  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomOutlinedTextFieldBasedOnDecorationBoxPreview": {
-    "captureLabel": "",
-    "functionName": "CustomOutlinedTextFieldBasedOnDecorationBoxPreview",
-    "module": "catalog",
-    "renderBasename": "CustomOutlinedTextFieldBasedOnDecorationBoxPreview-c1a90930.png",
-    "sha256": "b775e56ecbb8d4edce6852f798b676dc0d362c846d4a1b8cd0817167734c6188",
-    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
-  },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomPageSizeSamplePreview": {
     "captureLabel": "",
     "functionName": "CustomPageSizeSamplePreview",
     "module": "catalog",
     "renderBasename": "CustomPageSizeSamplePreview-31a63552.png",
     "sha256": "4331cc3e3d97db4a906e4149b7a03f2184b199844fd78f5c111c04522e77c623",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "CustomPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "CustomPolygonShapeSamplePreview-70031ebe.png",
+    "sha256": "769e58b10f5a0cc2cac22203af8e89a2092b10865658e87937c4f11c281234c9",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomPullRefreshSamplePreview": {
@@ -6069,14 +6069,6 @@
     "module": "catalog",
     "renderBasename": "CustomSaverSamplePreview-393a36ee.png",
     "sha256": "c3087446afe87c5da27035fd77db71f3d9911966b3cd33a452f80d731fbf8159",
-    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
-  },
-  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomTextFieldBasedOnDecorationBoxPreview": {
-    "captureLabel": "",
-    "functionName": "CustomTextFieldBasedOnDecorationBoxPreview",
-    "module": "catalog",
-    "renderBasename": "CustomTextFieldBasedOnDecorationBoxPreview-44a77dfa.png",
-    "sha256": "089680c430c62a21c01095f8fe54f16a3926c222d2cb0d814cb145cab7cd9bd3",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomTouchSlopSamplePreview": {
@@ -6148,7 +6140,7 @@
     "functionName": "DelegatedStateSamplePreview",
     "module": "catalog",
     "renderBasename": "DelegatedStateSamplePreview-f4c93513.png",
-    "sha256": "8ed5cdcff755ac244fa8db9b08a6016124c0eb1606050bb71bb33358ff8a8538",
+    "sha256": "f899279c7b04eefa136e6fd2447ffce35272776c0fec4f76c6203fd94a41abca",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.DerivedStateSamplePreview": {
@@ -6164,7 +6156,7 @@
     "functionName": "DestructuredStateSamplePreview",
     "module": "catalog",
     "renderBasename": "DestructuredStateSamplePreview-5a855b78.png",
-    "sha256": "8ed5cdcff755ac244fa8db9b08a6016124c0eb1606050bb71bb33358ff8a8538",
+    "sha256": "f899279c7b04eefa136e6fd2447ffce35272776c0fec4f76c6203fd94a41abca",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.DetectDragGesturesSamplePreview": {
@@ -6213,6 +6205,14 @@
     "module": "catalog",
     "renderBasename": "DeterminateProgressSemanticsSamplePreview-b3c0438b.png",
     "sha256": "81dac1d0a0a5e4cd5118f33e7c021490365a195bf3e07af1ad9c2798dd11aadc",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.DirectionalPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "DirectionalPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "DirectionalPolygonShapeSamplePreview-c19ff71e.png",
+    "sha256": "67899e336de997fcf68ac1de4b4ded9a1ed6e4aa996107308af47287c96afdea",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.DisableSelectionSamplePreview": {
@@ -6460,7 +6460,7 @@
     "functionName": "FluidExtendedFabPreview",
     "module": "catalog",
     "renderBasename": "FluidExtendedFabPreview-721e07a8.png",
-    "sha256": "5edaea1d6f5f8324ff9ed92cc5b6ea113dbef058ff0165a30a29bf00f3352c63",
+    "sha256": "f7d7ff751204736b815a285b6541fd5f403e87bad860dc47a065d4b94b146068",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.FocusGroupSamplePreview": {
@@ -6540,7 +6540,7 @@
     "functionName": "GestureAnimationSamplePreview",
     "module": "catalog",
     "renderBasename": "GestureAnimationSamplePreview-a0080720.png",
-    "sha256": "56b001b90a209c87e24a003e05da06bf55be886fec7656a1d794970e99cb2517",
+    "sha256": "23bcdfb04f40466fc535a1d959d411fd01f5ebe5ffcb34d30fe045316258fc41",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.GlobalPositionAwareModifierNodeSamplePreview": {
@@ -6887,6 +6887,22 @@
     "sha256": "c3087446afe87c5da27035fd77db71f3d9911966b3cd33a452f80d731fbf8159",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LazyListCacheWindowSamplePreview": {
+    "captureLabel": "",
+    "functionName": "LazyListCacheWindowSamplePreview",
+    "module": "catalog",
+    "renderBasename": "LazyListCacheWindowSamplePreview-afbe3e12.png",
+    "sha256": "47c45db135bb7ffc482ddff5a8d2cf8a8b6970817dd166501ca73d48de48cebb",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LazyListPrefetchStrategyMigrationSamplePreview": {
+    "captureLabel": "",
+    "functionName": "LazyListPrefetchStrategyMigrationSamplePreview",
+    "module": "catalog",
+    "renderBasename": "LazyListPrefetchStrategyMigrationSamplePreview-72cb5b56.png",
+    "sha256": "47c45db135bb7ffc482ddff5a8d2cf8a8b6970817dd166501ca73d48de48cebb",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LazyRowSamplePreview": {
     "captureLabel": "",
     "functionName": "LazyRowSamplePreview",
@@ -6901,6 +6917,14 @@
     "module": "catalog",
     "renderBasename": "LeadingIconTabsPreview-55957b23.png",
     "sha256": "d419e889eccade8ff6bfe567505a9c5ff8fede277868995c817648801d660e99",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LineHeightStylePerLineSamplePreview": {
+    "captureLabel": "",
+    "functionName": "LineHeightStylePerLineSamplePreview",
+    "module": "catalog",
+    "renderBasename": "LineHeightStylePerLineSamplePreview-f02edb12.png",
+    "sha256": "0cf22df3bea56a2178f1a11c6ddc8b66e1b462224c6be52c4d4e6307e047cc85",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LinearProgressIndicatorSamplePreview": {
@@ -6972,7 +6996,7 @@
     "functionName": "MaterialThemeSamplePreview",
     "module": "catalog",
     "renderBasename": "MaterialThemeSamplePreview-5c7dee53.png",
-    "sha256": "4f77df1995ff7e347f0bf1c3d3466cb1b2537873172170d82700d407baa1e2ed",
+    "sha256": "a01814a9435462ad1a34bbbc0139bef472de24b81c6ea9891533fd1362ab25d0",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.MaximumSamplePreview": {
@@ -7012,7 +7036,7 @@
     "functionName": "ModalBottomSheetSamplePreview",
     "module": "catalog",
     "renderBasename": "ModalBottomSheetSamplePreview-5e43365d.png",
-    "sha256": "9890d8217235ad6ee9a5eab15094336f8c429e7f1fc55417790e29a8fc356cb1",
+    "sha256": "9958affb3c252a578145903a80ca51bf43c14e0820e558545969db834c697dac",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ModalDrawerSamplePreview": {
@@ -7020,7 +7044,7 @@
     "functionName": "ModalDrawerSamplePreview",
     "module": "catalog",
     "renderBasename": "ModalDrawerSamplePreview-5298b4c1.png",
-    "sha256": "a664ba64effb2b2e6cf6e50e7bc79bd972a4410e9864ea7679f6a9faafb8b44f",
+    "sha256": "7f0d269c6a109c530de2969e896bae51f5515c02423dedfbb2561f1df4782565",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ModifierFactorySamplePreview": {
@@ -7109,6 +7133,14 @@
     "module": "catalog",
     "renderBasename": "MoreCorrectUniqueKeysPreview-baf7ba88.png",
     "sha256": "c3087446afe87c5da27035fd77db71f3d9911966b3cd33a452f80d731fbf8159",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.MorphPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "MorphPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "MorphPolygonShapeSamplePreview-480e7ddc.png",
+    "sha256": "8cc9db97b46349827cd274a2abb3e648b0e50dfb2e7661cd26bab1424510355d",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.MoveFocusSamplePreview": {
@@ -7391,6 +7423,14 @@
     "sha256": "6c9583e6163de6f9f036eefe6e2cd21c3034ae10a443a66aa82b1c99f4dc2453",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PillStarPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "PillStarPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "PillStarPolygonShapeSamplePreview-977d916b.png",
+    "sha256": "56fb47a1098193cf320c79f352d2b6066c57ee99e1e8c9a7bf99b2e81ac30083",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PinCodeEntryRowSamplePreview": {
     "captureLabel": "",
     "functionName": "PinCodeEntryRowSamplePreview",
@@ -7421,6 +7461,22 @@
     "module": "catalog",
     "renderBasename": "PointerInputModifierNodeSamplePreview-a4ce3f39.png",
     "sha256": "c3087446afe87c5da27035fd77db71f3d9911966b3cd33a452f80d731fbf8159",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "PolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "PolygonShapeSamplePreview-f509f76c.png",
+    "sha256": "bb11ff5068696f8c0d9e6fb10a9d584cdc17e66d4640cd5d2bd6f461a7401d3a",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PolygonShapeWithRoundingFractionSamplePreview": {
+    "captureLabel": "",
+    "functionName": "PolygonShapeWithRoundingFractionSamplePreview",
+    "module": "catalog",
+    "renderBasename": "PolygonShapeWithRoundingFractionSamplePreview-88ec2836.png",
+    "sha256": "7da1449f3a95286f758e8635066a74c987b81d0b24d8cc31cc20d46b680f8a78",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PreRotaryEventSamplePreview": {
@@ -7468,7 +7524,7 @@
     "functionName": "RangeSliderSamplePreview",
     "module": "catalog",
     "renderBasename": "RangeSliderSamplePreview-80f3f738.png",
-    "sha256": "059a05f58c3eff43a42f792295c9b50c89f845de3feffb186bcdf5ce9cc91798",
+    "sha256": "8221f5030afb58a950bc398e7dd5a215f9401570edd62c004245d088b4fed4f9",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.RegistrationFormSamplePreview": {
@@ -7559,6 +7615,22 @@
     "sha256": "8432e2b0e134e0ef9fd49336a521ba268460b6a670332b4672f1cdfb6d31a9a1",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.RoundedCornerShapeToPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "RoundedCornerShapeToPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "RoundedCornerShapeToPolygonShapeSamplePreview-bea2bf5a.png",
+    "sha256": "c4c2683fb135479454f4b0be1adb55d51b41e92aabcf924bd9f474366d75e03e",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.RuntimeTransformedPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "RuntimeTransformedPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "RuntimeTransformedPolygonShapeSamplePreview-3426c7e7.png",
+    "sha256": "b70cbfea58d0a95ee48f92b99454526b3d36d58c00cfa23dec99dd33b05b4cc9",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SameWidthBoxesPreview": {
     "captureLabel": "",
     "functionName": "SameWidthBoxesPreview",
@@ -7588,7 +7660,7 @@
     "functionName": "ScaffoldWithCoroutinesSnackbarPreview",
     "module": "catalog",
     "renderBasename": "ScaffoldWithCoroutinesSnackbarPreview-b59a8749.png",
-    "sha256": "90384f0a107ca6a9a48ab4d309705b18884cb4246671308348f3bad964a482a9",
+    "sha256": "edc39acab624080d2b970e677a105ca70314c36e560d251bee04a873127d006f",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaffoldWithCustomSnackbarPreview": {
@@ -7596,7 +7668,7 @@
     "functionName": "ScaffoldWithCustomSnackbarPreview",
     "module": "catalog",
     "renderBasename": "ScaffoldWithCustomSnackbarPreview-71bd737a.png",
-    "sha256": "1a1ed7e2020a1406c0bb6857ca69916e10072b9ccd336f2204fb5c24e57219df",
+    "sha256": "b480121bc3909c71ebfe3157759bd1dee7203914aa993c8a1fdc18cc8d7e7f2e",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaffoldWithSimpleSnackbarPreview": {
@@ -7604,7 +7676,7 @@
     "functionName": "ScaffoldWithSimpleSnackbarPreview",
     "module": "catalog",
     "renderBasename": "ScaffoldWithSimpleSnackbarPreview-1cf8a7c8.png",
-    "sha256": "a311499797b4c1bffb84f70733b0b3f6bd209b6548d47dc3e0eeb6088f0c3efc",
+    "sha256": "790331023cc9963f960c4ca5512ed5f114d1aff44b7930bb191afae95f618e1b",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaleNonUniformSamplePreview": {
@@ -7621,6 +7693,14 @@
     "module": "catalog",
     "renderBasename": "ScaleUniformSamplePreview-99da79bc.png",
     "sha256": "e9ba73fd6af1560746734eec0c9b4664534512f79fde8e43a95ed0d561e99e49",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaledToFitPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "ScaledToFitPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "ScaledToFitPolygonShapeSamplePreview-7fda2f4e.png",
+    "sha256": "b4a1581e3e202793cfed18eb6da5054599abd30bd85f0d8bf9bd78051ecd0f44",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScrollToPageSamplePreview": {
@@ -7804,7 +7884,7 @@
     "functionName": "SimpleExtendedFabNoIconPreview",
     "module": "catalog",
     "renderBasename": "SimpleExtendedFabNoIconPreview-e195ac43.png",
-    "sha256": "dd69e95d97d1a0cd934b774ed6161468d7be06582ac93980b30c98238fb56c6b",
+    "sha256": "9e766aebb6dd0f291c0c33f7ffcd39eeb214e9a4a766fdc24eae706d8a12fd39",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleExtendedFabWithIconPreview": {
@@ -7812,7 +7892,7 @@
     "functionName": "SimpleExtendedFabWithIconPreview",
     "module": "catalog",
     "renderBasename": "SimpleExtendedFabWithIconPreview-4c594060.png",
-    "sha256": "29affcb937625e460de40846235a1364c729bf7568239cbf7f8196fc27b9c170",
+    "sha256": "fbc665f5d5eab6ec5803739ff435552ac13784e63a39d21984972440c11f7473",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleFabPreview": {
@@ -7820,7 +7900,7 @@
     "functionName": "SimpleFabPreview",
     "module": "catalog",
     "renderBasename": "SimpleFabPreview-52d480dc.png",
-    "sha256": "a1366a7010cdf773b2919cbaa153d6476bc341d74c43dce52ddf07338e99945a",
+    "sha256": "e689fa028494a2cbad79982055d89ceb952550cafd372bf13696909d9687f452",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleFillHeightModifierPreview": {
@@ -8028,7 +8108,7 @@
     "functionName": "SimpleScaffoldWithTopBarPreview",
     "module": "catalog",
     "renderBasename": "SimpleScaffoldWithTopBarPreview-abc6eb3e.png",
-    "sha256": "9280840567725655c1faf6036c99d7d32acf2d631b32a67e4ca713e3a1f3e36a",
+    "sha256": "d379b437966f4eac2ea3d0e942664dc52f4f17dc351acec750613df5f79b21c7",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleSizeModifierPreview": {
@@ -8052,7 +8132,7 @@
     "functionName": "SimpleStateSamplePreview",
     "module": "catalog",
     "renderBasename": "SimpleStateSamplePreview-893d7666.png",
-    "sha256": "8ed5cdcff755ac244fa8db9b08a6016124c0eb1606050bb71bb33358ff8a8538",
+    "sha256": "f899279c7b04eefa136e6fd2447ffce35272776c0fec4f76c6203fd94a41abca",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleStyleSamplePreview": {
@@ -8124,7 +8204,7 @@
     "functionName": "SliderSamplePreview",
     "module": "catalog",
     "renderBasename": "SliderSamplePreview-49b80b1b.png",
-    "sha256": "d621b07ace7ff5d1502b6e12d7aa0f16910ef27de9828765b3d0bf60d9ab4460",
+    "sha256": "f3e08a4fcaa514bdd472292161eb087b721a42231283289a615ba77845973860",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SnapFlingBehaviorCustomizedSamplePreview": {
@@ -8207,12 +8287,20 @@
     "sha256": "366f2403785f0abefa5bb1e62e33e21905addea24ce8915daf2999c4b5f83e2d",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StarPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "StarPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "StarPolygonShapeSamplePreview-f15a63b7.png",
+    "sha256": "b1bff7b1ced5fb23a7e93182b6e1224ea20c18010a20636212724913bcc39d71",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StepRangeSliderSamplePreview": {
     "captureLabel": "",
     "functionName": "StepRangeSliderSamplePreview",
     "module": "catalog",
     "renderBasename": "StepRangeSliderSamplePreview-6dc69192.png",
-    "sha256": "9bb861f46b8d8f151dd0d261729f44c81182ea885d83f656beba447f6ac97264",
+    "sha256": "6ffe84be9a84a2c6c54c734bca02cd77482f06d57c0331dab509fca2af1904a0",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StepsSliderSamplePreview": {
@@ -8220,7 +8308,7 @@
     "functionName": "StepsSliderSamplePreview",
     "module": "catalog",
     "renderBasename": "StepsSliderSamplePreview-20c4dc3d.png",
-    "sha256": "f4747e0ec178e720abd32e94cc609735941906851d55727374467bf8a1031c1d",
+    "sha256": "44de91e26dbe28762614e00d0e1f37c707dc170b4c6c845d1360c7b109d16c93",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StickyHeaderHeaderIndexSamplePreview": {
@@ -8308,7 +8396,7 @@
     "functionName": "SwitchSamplePreview",
     "module": "catalog",
     "renderBasename": "SwitchSamplePreview-36930253.png",
-    "sha256": "54434ac923857a711562a22f05008071cf8ae15090f0f08ed9b0b6035ff33801",
+    "sha256": "0aeb90dbece6961f1580e7ce9e0f8a356c50967a813cecfc3781f19b0e95ad42",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SymmetricPaddingModifierPreview": {
@@ -8317,6 +8405,14 @@
     "module": "catalog",
     "renderBasename": "SymmetricPaddingModifierPreview-d854359d.png",
     "sha256": "1d393057641b2fee32784e4f6966ba2754eed1f1f085ed6337725249743923bd",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TaskDispatchersSamplePreview": {
+    "captureLabel": "",
+    "functionName": "TaskDispatchersSamplePreview",
+    "module": "catalog",
+    "renderBasename": "TaskDispatchersSamplePreview-49c00ac7.png",
+    "sha256": "4378eab68a9472e9e4142ecea9d6ff1e7c2a5dfd0e0a2f2bf0b8f32cbe1f36be",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TextAndIconTabsPreview": {
@@ -8591,6 +8687,14 @@
     "sha256": "cb0b682499521aa77e5b99c872716811dd6eca032e8cd80a2b968e1b8d235850",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TransformedPolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "TransformedPolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "TransformedPolygonShapeSamplePreview-db3c2034.png",
+    "sha256": "cc9a1ed34b7714822146074448b5c03bd48b461a6ecf53ff92ebd366bcf43ff4",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TriStateCheckboxSamplePreview": {
     "captureLabel": "",
     "functionName": "TriStateCheckboxSamplePreview",
@@ -8621,6 +8725,14 @@
     "module": "catalog",
     "renderBasename": "TwoLineRtlLtrListItemsPreview-70a5ddbc.png",
     "sha256": "fb00cfea30c109154d3e1490ab451112224f66543aa49fb46d2c49d856917493",
+    "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
+  },
+  "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.UnitSpacePolygonShapeSamplePreview": {
+    "captureLabel": "",
+    "functionName": "UnitSpacePolygonShapeSamplePreview",
+    "module": "catalog",
+    "renderBasename": "UnitSpacePolygonShapeSamplePreview-d9cc3bb9.png",
+    "sha256": "bfa3a5c62dd9edc2fce8a5027b3245efcd62ecf71f2aea215f6718c6e3829dda",
     "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt"
   },
   "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.VerticalDragSamplePreview": {
