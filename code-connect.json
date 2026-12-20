@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":catalog"
   },
-  "generatedAt": "2026-12-14T07:01:56.838Z",
+  "generatedAt": "2026-12-20T09:03:01.571Z",
   "mappings": [
     {
       "componentId": "AnchoredDraggable/AnchoredDraggableAnchorsFromCompositionSample",
@@ -882,12 +882,12 @@
     {
       "componentId": "LazyDsl/LazyListCacheWindowSample",
       "figmaLayerName": "LazyDsl/LazyListCacheWindowSample",
-      "componentName": "LazyListCacheWindowSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "LazyListCacheWindowSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "LazyListCacheWindowSampleAndroidPreview",
-      "figmaSvg": "figma/lazydsl-lazylistcachewindowsample.svg"
+      "previewName": "LazyListCacheWindowSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/lazydsl-lazylistcachewindowsample__ideal__default.svg"
     },
     {
       "componentId": "LazyDsl/LazyListCustomScrollUsingLazyLayoutScrollScopeSample",
@@ -902,12 +902,12 @@
     {
       "componentId": "LazyDsl/LazyListPrefetchStrategyMigrationSample",
       "figmaLayerName": "LazyDsl/LazyListPrefetchStrategyMigrationSample",
-      "componentName": "LazyListPrefetchStrategyMigrationSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "LazyListPrefetchStrategyMigrationSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "LazyListPrefetchStrategyMigrationSampleAndroidPreview",
-      "figmaSvg": "figma/lazydsl-lazylistprefetchstrategymigrationsample.svg"
+      "previewName": "LazyListPrefetchStrategyMigrationSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/lazydsl-lazylistprefetchstrategymigrationsample__ideal__default.svg"
     },
     {
       "componentId": "LazyDsl/LazyRowSample",
@@ -1301,122 +1301,122 @@
     {
       "componentId": "PolygonShape/CustomPolygonShapeSample",
       "figmaLayerName": "PolygonShape/CustomPolygonShapeSample",
-      "componentName": "CustomPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "CustomPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "CustomPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-custompolygonshapesample.svg"
+      "previewName": "CustomPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-custompolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/DirectionalPolygonShapeSample",
       "figmaLayerName": "PolygonShape/DirectionalPolygonShapeSample",
-      "componentName": "DirectionalPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "DirectionalPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "DirectionalPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-directionalpolygonshapesample.svg"
+      "previewName": "DirectionalPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-directionalpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/MorphPolygonShapeSample",
       "figmaLayerName": "PolygonShape/MorphPolygonShapeSample",
-      "componentName": "MorphPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "MorphPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "MorphPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-morphpolygonshapesample.svg"
+      "previewName": "MorphPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-morphpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/PillStarPolygonShapeSample",
       "figmaLayerName": "PolygonShape/PillStarPolygonShapeSample",
-      "componentName": "PillStarPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "PillStarPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "PillStarPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-pillstarpolygonshapesample.svg"
+      "previewName": "PillStarPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-pillstarpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/PolygonShapeSample",
       "figmaLayerName": "PolygonShape/PolygonShapeSample",
-      "componentName": "PolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "PolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "PolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-polygonshapesample.svg"
+      "previewName": "PolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-polygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/PolygonShapeWithRoundingFractionSample",
       "figmaLayerName": "PolygonShape/PolygonShapeWithRoundingFractionSample",
-      "componentName": "PolygonShapeWithRoundingFractionSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "PolygonShapeWithRoundingFractionSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "PolygonShapeWithRoundingFractionSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-polygonshapewithroundingfractionsample.svg"
+      "previewName": "PolygonShapeWithRoundingFractionSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-polygonshapewithroundingfractionsample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/RoundedCornerShapeToPolygonShapeSample",
       "figmaLayerName": "PolygonShape/RoundedCornerShapeToPolygonShapeSample",
-      "componentName": "RoundedCornerShapeToPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "RoundedCornerShapeToPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "RoundedCornerShapeToPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-roundedcornershapetopolygonshapesample.svg"
+      "previewName": "RoundedCornerShapeToPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-roundedcornershapetopolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/RuntimeTransformedPolygonShapeSample",
       "figmaLayerName": "PolygonShape/RuntimeTransformedPolygonShapeSample",
-      "componentName": "RuntimeTransformedPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "RuntimeTransformedPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "RuntimeTransformedPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-runtimetransformedpolygonshapesample.svg"
+      "previewName": "RuntimeTransformedPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-runtimetransformedpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/ScaledToFitPolygonShapeSample",
       "figmaLayerName": "PolygonShape/ScaledToFitPolygonShapeSample",
-      "componentName": "ScaledToFitPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "ScaledToFitPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "ScaledToFitPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-scaledtofitpolygonshapesample.svg"
+      "previewName": "ScaledToFitPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-scaledtofitpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/StarPolygonShapeSample",
       "figmaLayerName": "PolygonShape/StarPolygonShapeSample",
-      "componentName": "StarPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "StarPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "StarPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-starpolygonshapesample.svg"
+      "previewName": "StarPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-starpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/TransformedPolygonShapeSample",
       "figmaLayerName": "PolygonShape/TransformedPolygonShapeSample",
-      "componentName": "TransformedPolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "TransformedPolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "TransformedPolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-transformedpolygonshapesample.svg"
+      "previewName": "TransformedPolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-transformedpolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "PolygonShape/UnitSpacePolygonShapeSample",
       "figmaLayerName": "PolygonShape/UnitSpacePolygonShapeSample",
-      "componentName": "UnitSpacePolygonShapeSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "UnitSpacePolygonShapeSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "UnitSpacePolygonShapeSampleAndroidPreview",
-      "figmaSvg": "figma/polygonshape-unitspacepolygonshapesample.svg"
+      "previewName": "UnitSpacePolygonShapeSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-unitspacepolygonshapesample__ideal__default.svg"
     },
     {
       "componentId": "ProgressSemantics/DeterminateProgressSemanticsSample",
@@ -1656,7 +1656,7 @@
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "SimpleStyleSamplePreview",
-      "figmaSvg": "figma/style-simplestylesample.svg"
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/style-simplestylesample__ideal__default.svg"
     },
     {
       "componentId": "Style/StyleAnimationSample",
@@ -1666,7 +1666,7 @@
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "StyleAnimationSamplePreview",
-      "figmaSvg": "figma/style-styleanimationsample.svg"
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/style-styleanimationsample__ideal__default.svg"
     },
     {
       "componentId": "Style/StyleForegroundBackgroundSample",
@@ -1696,7 +1696,7 @@
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "StyleStateSamplePreview",
-      "figmaSvg": "figma/style-stylestatesample.svg"
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/style-stylestatesample__ideal__default.svg"
     },
     {
       "componentId": "Style/TextStyleTextMotionSample",
@@ -3025,7 +3025,7 @@
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "DrawModifierNodeSamplePreview",
-      "figmaSvg": "figma/drawmodifier-drawmodifiernodesample.svg"
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/drawmodifier-drawmodifiernodesample__ideal__default.svg"
     },
     {
       "componentId": "DrawModifier/DrawWithCacheContentSample",
@@ -3964,7 +3964,7 @@
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "SoftwareKeyboardControllerSamplePreview",
-      "figmaSvg": "figma/softwarekeyboardcontroller-softwarekeyboardcontrollersample.svg"
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/softwarekeyboardcontroller-softwarekeyboardcontrollersample__ideal__default.svg"
     },
     {
       "componentId": "SoundEffect/InteractionSoundSamples",
@@ -3979,12 +3979,12 @@
     {
       "componentId": "TaskDispatchers/TaskDispatchersSample",
       "figmaLayerName": "TaskDispatchers/TaskDispatchersSample",
-      "componentName": "TaskDispatchersSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "TaskDispatchersSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "TaskDispatchersSampleAndroidPreview",
-      "figmaSvg": "figma/taskdispatchers-taskdispatcherssample.svg"
+      "previewName": "TaskDispatchersSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/taskdispatchers-taskdispatcherssample__ideal__default.svg"
     },
     {
       "componentId": "WindowInsetsRulers/InsetsRulersAlphaSample",
@@ -4397,12 +4397,12 @@
     {
       "componentId": "LineHeightStyle/LineHeightStylePerLineSample",
       "figmaLayerName": "LineHeightStyle/LineHeightStylePerLineSample",
-      "componentName": "LineHeightStylePerLineSampleAndroidPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
+      "componentName": "LineHeightStylePerLineSamplePreview",
+      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "label": "Compose",
       "confidence": "preview-fallback",
-      "previewName": "LineHeightStylePerLineSampleAndroidPreview",
-      "figmaSvg": "figma/lineheightstyle-lineheightstyleperlinesample.svg"
+      "previewName": "LineHeightStylePerLineSamplePreview",
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/lineheightstyle-lineheightstyleperlinesample__ideal__default.svg"
     },
     {
       "componentId": "ParagraphStyle/ParagraphStyleAnnotatedStringsSample",
@@ -6211,27 +6211,7 @@
       "label": "Compose",
       "confidence": "preview-fallback",
       "previewName": "TextWithLinksPreview",
-      "figmaSvg": "figma/text-textwithlinks.svg"
-    },
-    {
-      "componentId": "TextField/CustomOutlinedTextFieldBasedOnDecorationBox",
-      "figmaLayerName": "TextField/CustomOutlinedTextFieldBasedOnDecorationBox",
-      "componentName": "CustomOutlinedTextFieldBasedOnDecorationBoxPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
-      "label": "Compose",
-      "confidence": "preview-fallback",
-      "previewName": "CustomOutlinedTextFieldBasedOnDecorationBoxPreview",
-      "figmaSvg": "figma/textfield-customoutlinedtextfieldbasedondecorationbox.svg"
-    },
-    {
-      "componentId": "TextField/CustomTextFieldBasedOnDecorationBox",
-      "figmaLayerName": "TextField/CustomTextFieldBasedOnDecorationBox",
-      "componentName": "CustomTextFieldBasedOnDecorationBoxPreview",
-      "source": "https://github.com/yschimke/compose-ui-samples/blob/main/catalog/src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
-      "label": "Compose",
-      "confidence": "preview-fallback",
-      "previewName": "CustomTextFieldBasedOnDecorationBoxPreview",
-      "figmaSvg": "figma/textfield-customtextfieldbasedondecorationbox.svg"
+      "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/text-textwithlinks__ideal__default.svg"
     },
     {
       "componentId": "TextField/OutlinedTextFieldWithInitialValueAndSelection",

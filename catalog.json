@@ -1474,7 +1474,7 @@
       "wireframe": "wireframes/basictextfield-placeholderbasictextfieldsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1133,
+      "bodyLine": 1153,
       "sourceDirectory": "catalog",
       "sourceFunction": "PlaceholderBasicTextFieldSamplePreview"
     },
@@ -1528,7 +1528,7 @@
       "wireframe": "wireframes/basictextfield-textfieldwithiconsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1633,
+      "bodyLine": 1681,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithIconSamplePreview"
     },
@@ -2496,7 +2496,7 @@
       "wireframe": "wireframes/customtouchslop-customtouchslopsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 477,
+      "bodyLine": 473,
       "sourceDirectory": "catalog",
       "sourceFunction": "CustomTouchSlopSamplePreview"
     },
@@ -2550,7 +2550,7 @@
       "wireframe": "wireframes/darktheme-darkthemesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 481,
+      "bodyLine": 477,
       "sourceDirectory": "catalog",
       "sourceFunction": "DarkThemeSamplePreview"
     },
@@ -2784,7 +2784,7 @@
       "wireframe": "wireframes/draggesturedetector-detectdraggesturessample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 517,
+      "bodyLine": 513,
       "sourceDirectory": "catalog",
       "sourceFunction": "DetectDragGesturesSamplePreview"
     },
@@ -2823,7 +2823,7 @@
       "wireframe": "wireframes/draggesturedetector-detectdragwithlongpressgesturessample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 521,
+      "bodyLine": 517,
       "sourceDirectory": "catalog",
       "sourceFunction": "DetectDragWithLongPressGesturesSamplePreview"
     },
@@ -2862,7 +2862,7 @@
       "wireframe": "wireframes/draggesturedetector-detecthorizontaldraggesturessample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 525,
+      "bodyLine": 521,
       "sourceDirectory": "catalog",
       "sourceFunction": "DetectHorizontalDragGesturesSamplePreview"
     },
@@ -2901,7 +2901,7 @@
       "wireframe": "wireframes/draggesturedetector-detectverticaldraggesturessample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 533,
+      "bodyLine": 529,
       "sourceDirectory": "catalog",
       "sourceFunction": "DetectVerticalDragGesturesSamplePreview"
     },
@@ -3018,7 +3018,7 @@
       "wireframe": "wireframes/draggesturedetector-verticaldragsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1745,
+      "bodyLine": 1801,
       "sourceDirectory": "catalog",
       "sourceFunction": "VerticalDragSamplePreview"
     },
@@ -4007,7 +4007,7 @@
       "wireframe": "wireframes/interactionsource-simpleinteractionsourcesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1409,
+      "bodyLine": 1449,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleInteractionSourceSamplePreview"
     },
@@ -4056,6 +4056,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 63,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 242,
             "width": 966,
             "height": 168
@@ -4066,6 +4075,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 263,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
         },
         {
           "bounds": {
@@ -4084,6 +4102,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 463,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 642,
             "width": 966,
             "height": 168
@@ -4098,6 +4125,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 663,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 842,
             "width": 966,
             "height": 168
@@ -4108,6 +4144,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 863,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4165,6 +4210,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 63,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 242,
             "width": 966,
             "height": 168
@@ -4179,6 +4233,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 263,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 442,
             "width": 966,
             "height": 231
@@ -4189,6 +4252,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 463,
+            "width": 966,
+            "height": 210
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4197,7 +4269,7 @@
       "wireframe": "wireframes/keyboardform-datetimeschedulerformsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 485,
+      "bodyLine": 481,
       "sourceDirectory": "catalog",
       "sourceFunction": "DateTimeSchedulerFormSamplePreview"
     },
@@ -4267,6 +4339,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 63,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 242,
             "width": 966,
             "height": 168
@@ -4281,6 +4362,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 263,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 442,
             "width": 661,
             "height": 168
@@ -4291,6 +4381,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 463,
+            "width": 661,
+            "height": 147
+          },
+          "cornerRadius": 4
         },
         {
           "bounds": {
@@ -4319,6 +4418,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 663,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 842,
             "width": 966,
             "height": 168
@@ -4333,6 +4441,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 863,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 1042,
             "width": 966,
             "height": 168
@@ -4343,6 +4460,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 1063,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4351,7 +4477,7 @@
       "wireframe": "wireframes/keyboardform-registrationformsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1169,
+      "bodyLine": 1197,
       "sourceDirectory": "catalog",
       "sourceFunction": "RegistrationFormSamplePreview"
     },
@@ -4400,6 +4526,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 63,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 242,
             "width": 966,
             "height": 168
@@ -4410,6 +4545,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 263,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
         },
         {
           "bounds": {
@@ -4428,6 +4572,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 463,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 642,
             "width": 966,
             "height": 168
@@ -4442,6 +4595,15 @@
         {
           "bounds": {
             "x": 42,
+            "y": 663,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 42,
             "y": 842,
             "width": 966,
             "height": 168
@@ -4452,6 +4614,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 42,
+            "y": 863,
+            "width": 966,
+            "height": 147
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4460,7 +4631,7 @@
       "wireframe": "wireframes/keyboardform-specialtyinputsformsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1529,
+      "bodyLine": 1569,
       "sourceDirectory": "catalog",
       "sourceFunction": "SpecialtyInputsFormSamplePreview"
     },
@@ -4509,6 +4680,15 @@
         {
           "bounds": {
             "x": 0,
+            "y": 21,
+            "width": 1050,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 0,
             "y": 189,
             "width": 1050,
             "height": 168
@@ -4519,6 +4699,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 0,
+            "y": 210,
+            "width": 1050,
+            "height": 147
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4576,6 +4765,15 @@
         {
           "bounds": {
             "x": 0,
+            "y": 21,
+            "width": 1050,
+            "height": 147
+          },
+          "cornerRadius": 4
+        },
+        {
+          "bounds": {
+            "x": 0,
             "y": 189,
             "width": 1050,
             "height": 168
@@ -4586,6 +4784,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 0,
+            "y": 210,
+            "width": 1050,
+            "height": 147
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4594,7 +4801,7 @@
       "wireframe": "wireframes/keyboardtype-decimalinputsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 489,
+      "bodyLine": 485,
       "sourceDirectory": "catalog",
       "sourceFunction": "DecimalInputSamplePreview"
     },
@@ -4639,6 +4846,15 @@
             "end": 0,
             "bottom": 0
           }
+        },
+        {
+          "bounds": {
+            "x": 0,
+            "y": 21,
+            "width": 1050,
+            "height": 147
+          },
+          "cornerRadius": 4
         }
       ],
       "section": "Foundation",
@@ -4723,7 +4939,7 @@
       "wireframe": "wireframes/keyboardtype-pincodeentryrowsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1129,
+      "bodyLine": 1149,
       "sourceDirectory": "catalog",
       "sourceFunction": "PinCodeEntryRowSamplePreview"
     },
@@ -5071,7 +5287,7 @@
       "wireframe": "wireframes/lazydsl-lazycolumnwithlazyrowssample.svg",
       "sourceFile": "src/main/kotlin/upstream/androidx/compose/foundation/samples/LazyDslSamples.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 257,
+      "bodyLine": 296,
       "sourceDirectory": "catalog",
       "sourceFunction": "LazyColumnWithLazyRowsSample"
     },
@@ -5082,9 +5298,23 @@
           "variant": "ideal",
           "path": "images/lazydsl-lazylistcachewindowsample/ideal__default.png",
           "state": "default",
-          "width": 122,
+          "width": 143,
           "height": 2100,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lazydsl-lazylistcachewindowsample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.LazyListCacheWindowSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/lazydsl-lazylistcachewindowsample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/lazydsl-lazylistcachewindowsample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 122,
+          "height": 2100,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lazydsl-lazylistcachewindowsample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -5092,13 +5322,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "LazyDsl",
-      "caption": "`LazyListCacheWindowSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`LazyListCacheWindowSample` — desktop and Android.",
       "wireframe": "wireframes/lazydsl-lazylistcachewindowsample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1399,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "LazyListCacheWindowSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 877,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "LazyListCacheWindowSamplePreview"
     },
     {
       "componentId": "LazyDsl/LazyListCustomScrollUsingLazyLayoutScrollScopeSample",
@@ -5293,7 +5523,7 @@
       "wireframe": "wireframes/lazydsl-lazylistcustomscrollusinglazylayoutscrollscopesample.svg",
       "sourceFile": "src/main/kotlin/upstream/androidx/compose/foundation/samples/LazyDslSamples.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 214,
+      "bodyLine": 253,
       "sourceDirectory": "catalog",
       "sourceFunction": "LazyListCustomScrollUsingLazyLayoutScrollScopeSample"
     },
@@ -5304,9 +5534,23 @@
           "variant": "ideal",
           "path": "images/lazydsl-lazylistprefetchstrategymigrationsample/ideal__default.png",
           "state": "default",
-          "width": 122,
+          "width": 143,
           "height": 2100,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lazydsl-lazylistprefetchstrategymigrationsample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.LazyListPrefetchStrategyMigrationSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/lazydsl-lazylistprefetchstrategymigrationsample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/lazydsl-lazylistprefetchstrategymigrationsample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 122,
+          "height": 2100,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lazydsl-lazylistprefetchstrategymigrationsample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -5314,13 +5558,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "LazyDsl",
-      "caption": "`LazyListPrefetchStrategyMigrationSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`LazyListPrefetchStrategyMigrationSample` — desktop and Android.",
       "wireframe": "wireframes/lazydsl-lazylistprefetchstrategymigrationsample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1407,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "LazyListPrefetchStrategyMigrationSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 881,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "LazyListPrefetchStrategyMigrationSamplePreview"
     },
     {
       "componentId": "LazyDsl/LazyRowSample",
@@ -5357,7 +5601,7 @@
       "wireframe": "wireframes/lazydsl-lazyrowsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 877,
+      "bodyLine": 885,
       "sourceDirectory": "catalog",
       "sourceFunction": "LazyRowSamplePreview"
     },
@@ -5442,7 +5686,7 @@
       "wireframe": "wireframes/lazydsl-stickyheadergridsample.svg",
       "sourceFile": "src/main/kotlin/upstream/androidx/compose/foundation/samples/LazyDslSamples.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 110,
+      "bodyLine": 149,
       "sourceDirectory": "catalog",
       "sourceFunction": "StickyHeaderGridSample"
     },
@@ -5557,7 +5801,7 @@
       "wireframe": "wireframes/lazydsl-stickyheaderheaderindexsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1545,
+      "bodyLine": 1589,
       "sourceDirectory": "catalog",
       "sourceFunction": "StickyHeaderHeaderIndexSamplePreview"
     },
@@ -5672,7 +5916,7 @@
       "wireframe": "wireframes/lazydsl-stickyheaderlistsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1549,
+      "bodyLine": 1593,
       "sourceDirectory": "catalog",
       "sourceFunction": "StickyHeaderListSamplePreview"
     },
@@ -7759,7 +8003,7 @@
       "wireframe": "wireframes/overscroll-overscrollrenderedontopoflazylistdecorations.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1061,
+      "bodyLine": 1077,
       "sourceDirectory": "catalog",
       "sourceFunction": "OverscrollRenderedOnTopOfLazyListDecorationsPreview"
     },
@@ -7798,7 +8042,7 @@
       "wireframe": "wireframes/overscroll-overscrollsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1065,
+      "bodyLine": 1081,
       "sourceDirectory": "catalog",
       "sourceFunction": "OverscrollSamplePreview"
     },
@@ -7837,7 +8081,7 @@
       "wireframe": "wireframes/overscroll-overscrollwithdraggable_after.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1069,
+      "bodyLine": 1085,
       "sourceDirectory": "catalog",
       "sourceFunction": "OverscrollWithDraggable_AfterPreview"
     },
@@ -7876,7 +8120,7 @@
       "wireframe": "wireframes/overscroll-overscrollwithdraggable_before.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1073,
+      "bodyLine": 1089,
       "sourceDirectory": "catalog",
       "sourceFunction": "OverscrollWithDraggable_BeforePreview"
     },
@@ -8057,7 +8301,7 @@
       "wireframe": "wireframes/pager-custompagesizesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 461,
+      "bodyLine": 457,
       "sourceDirectory": "catalog",
       "sourceFunction": "CustomPageSizeSamplePreview"
     },
@@ -8431,7 +8675,7 @@
       "wireframe": "wireframes/pager-observingstatechangesinpagerstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1017,
+      "bodyLine": 1033,
       "sourceDirectory": "catalog",
       "sourceFunction": "ObservingStateChangesInPagerStateSamplePreview"
     },
@@ -8516,7 +8760,7 @@
       "wireframe": "wireframes/pager-pagercustomanimatescrolltopage.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1101,
+      "bodyLine": 1117,
       "sourceDirectory": "catalog",
       "sourceFunction": "PagerCustomAnimateScrollToPagePreview"
     },
@@ -8655,7 +8899,7 @@
       "wireframe": "wireframes/pager-pagerwithstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1105,
+      "bodyLine": 1121,
       "sourceDirectory": "catalog",
       "sourceFunction": "PagerWithStateSamplePreview"
     },
@@ -8740,7 +8984,7 @@
       "wireframe": "wireframes/pager-scrolltopagesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1265,
+      "bodyLine": 1305,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScrollToPageSamplePreview"
     },
@@ -8794,7 +9038,7 @@
       "wireframe": "wireframes/pager-simplehorizontalpagersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1405,
+      "bodyLine": 1445,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleHorizontalPagerSamplePreview"
     },
@@ -8848,7 +9092,7 @@
       "wireframe": "wireframes/pager-simpleverticalpagersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1473,
+      "bodyLine": 1513,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleVerticalPagerSamplePreview"
     },
@@ -8862,6 +9106,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-custompolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.CustomPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-custompolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-custompolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-custompolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -8869,13 +9127,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`CustomPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`CustomPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-custompolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 655,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "CustomPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 461,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "CustomPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/DirectionalPolygonShapeSample",
@@ -8887,6 +9145,20 @@
           "width": 315,
           "height": 168,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-directionalpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.DirectionalPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-directionalpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-directionalpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 315,
+          "height": 168,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-directionalpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -8894,13 +9166,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`DirectionalPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`DirectionalPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-directionalpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 763,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "DirectionalPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 537,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "DirectionalPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/MorphPolygonShapeSample",
@@ -8912,6 +9184,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-morphpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.MorphPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-morphpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-morphpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-morphpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -8919,13 +9205,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`MorphPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`MorphPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-morphpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1559,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "MorphPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1001,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "MorphPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/PillStarPolygonShapeSample",
@@ -8937,6 +9223,20 @@
           "width": 368,
           "height": 168,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-pillstarpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.PillStarPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-pillstarpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-pillstarpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 368,
+          "height": 168,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-pillstarpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -8944,13 +9244,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`PillStarPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`PillStarPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-pillstarpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1723,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "PillStarPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1145,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "PillStarPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/PolygonShapeSample",
@@ -8962,6 +9262,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-polygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.PolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-polygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-polygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-polygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -8969,13 +9283,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`PolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`PolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-polygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1747,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "PolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1165,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "PolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/PolygonShapeWithRoundingFractionSample",
@@ -8987,6 +9301,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-polygonshapewithroundingfractionsample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.PolygonShapeWithRoundingFractionSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-polygonshapewithroundingfractionsample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-polygonshapewithroundingfractionsample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-polygonshapewithroundingfractionsample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -8994,13 +9322,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`PolygonShapeWithRoundingFractionSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`PolygonShapeWithRoundingFractionSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-polygonshapewithroundingfractionsample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1751,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "PolygonShapeWithRoundingFractionSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1169,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "PolygonShapeWithRoundingFractionSamplePreview"
     },
     {
       "componentId": "PolygonShape/RoundedCornerShapeToPolygonShapeSample",
@@ -9012,6 +9340,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-roundedcornershapetopolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.RoundedCornerShapeToPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-roundedcornershapetopolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-roundedcornershapetopolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-roundedcornershapetopolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -9019,13 +9361,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`RoundedCornerShapeToPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`RoundedCornerShapeToPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-roundedcornershapetopolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1863,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "RoundedCornerShapeToPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1241,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "RoundedCornerShapeToPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/RuntimeTransformedPolygonShapeSample",
@@ -9037,6 +9379,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-runtimetransformedpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.RuntimeTransformedPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-runtimetransformedpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-runtimetransformedpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-runtimetransformedpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -9044,13 +9400,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`RuntimeTransformedPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`RuntimeTransformedPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-runtimetransformedpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1867,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "RuntimeTransformedPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1245,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "RuntimeTransformedPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/ScaledToFitPolygonShapeSample",
@@ -9062,6 +9418,20 @@
           "width": 420,
           "height": 168,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-scaledtofitpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.ScaledToFitPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-scaledtofitpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-scaledtofitpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 420,
+          "height": 168,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-scaledtofitpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -9069,13 +9439,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`ScaledToFitPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`ScaledToFitPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-scaledtofitpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1899,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "ScaledToFitPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1273,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "ScaledToFitPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/StarPolygonShapeSample",
@@ -9087,6 +9457,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-starpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.StarPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-starpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-starpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-starpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -9094,13 +9478,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`StarPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`StarPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-starpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 2279,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "StarPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1577,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "StarPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/TransformedPolygonShapeSample",
@@ -9112,6 +9496,20 @@
           "width": 252,
           "height": 252,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-transformedpolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.TransformedPolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-transformedpolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-transformedpolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 252,
+          "height": 252,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-transformedpolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -9119,13 +9517,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`TransformedPolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`TransformedPolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-transformedpolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 2491,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "TransformedPolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1777,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "TransformedPolygonShapeSamplePreview"
     },
     {
       "componentId": "PolygonShape/UnitSpacePolygonShapeSample",
@@ -9137,6 +9535,20 @@
           "width": 315,
           "height": 221,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-unitspacepolygonshapesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.UnitSpacePolygonShapeSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/polygonshape-unitspacepolygonshapesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/polygonshape-unitspacepolygonshapesample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 315,
+          "height": 221,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/polygonshape-unitspacepolygonshapesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -9144,13 +9556,13 @@
       "redlines": [],
       "section": "Foundation",
       "group": "PolygonShape",
-      "caption": "`UnitSpacePolygonShapeSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`UnitSpacePolygonShapeSample` — desktop and Android.",
       "wireframe": "wireframes/polygonshape-unitspacepolygonshapesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 2515,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "UnitSpacePolygonShapeSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1797,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "UnitSpacePolygonShapeSamplePreview"
     },
     {
       "componentId": "ProgressSemantics/DeterminateProgressSemanticsSample",
@@ -9187,7 +9599,7 @@
       "wireframe": "wireframes/progresssemantics-determinateprogresssemanticssample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 537,
+      "bodyLine": 533,
       "sourceDirectory": "catalog",
       "sourceFunction": "DeterminateProgressSemanticsSamplePreview"
     },
@@ -9450,7 +9862,7 @@
       "wireframe": "wireframes/scrollable-scrollablesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1253,
+      "bodyLine": 1293,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScrollableSamplePreview"
     },
@@ -9489,7 +9901,7 @@
       "wireframe": "wireframes/scrollable2d-scrollable2dsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1245,
+      "bodyLine": 1285,
       "sourceDirectory": "catalog",
       "sourceFunction": "Scrollable2DSamplePreview"
     },
@@ -10129,7 +10541,7 @@
       "wireframe": "wireframes/scrollablearea-scrollableareasample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1249,
+      "bodyLine": 1289,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScrollableAreaSamplePreview"
     },
@@ -10303,7 +10715,7 @@
       "wireframe": "wireframes/scroller-verticalscrollexample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1749,
+      "bodyLine": 1805,
       "sourceDirectory": "catalog",
       "sourceFunction": "VerticalScrollExamplePreview"
     },
@@ -10342,7 +10754,7 @@
       "wireframe": "wireframes/selectable-selectablesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1269,
+      "bodyLine": 1309,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectableSamplePreview"
     },
@@ -10523,7 +10935,7 @@
       "wireframe": "wireframes/selection-selectallsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1277,
+      "bodyLine": 1317,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectAllSamplePreview"
     },
@@ -10562,7 +10974,7 @@
       "wireframe": "wireframes/selection-selectionsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1281,
+      "bodyLine": 1321,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectionSamplePreview"
     },
@@ -10601,7 +11013,7 @@
       "wireframe": "wireframes/selection-selectionstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1285,
+      "bodyLine": 1325,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectionStateSamplePreview"
     },
@@ -10672,7 +11084,7 @@
       "wireframe": "wireframes/selection-selectquerysample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1289,
+      "bodyLine": 1329,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectQuerySamplePreview"
     },
@@ -10743,7 +11155,7 @@
       "wireframe": "wireframes/selection-selectthirdtextsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1293,
+      "bodyLine": 1333,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectThirdTextSamplePreview"
     },
@@ -10825,7 +11237,7 @@
       "wireframe": "wireframes/snapflingbehavior-snapflingbehaviorcustomizedsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1497,
+      "bodyLine": 1537,
       "sourceDirectory": "catalog",
       "sourceFunction": "SnapFlingBehaviorCustomizedSamplePreview"
     },
@@ -10907,7 +11319,7 @@
       "wireframe": "wireframes/snapflingbehavior-snapflingbehaviorsimplesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1501,
+      "bodyLine": 1541,
       "sourceDirectory": "catalog",
       "sourceFunction": "SnapFlingBehaviorSimpleSamplePreview"
     },
@@ -10989,7 +11401,7 @@
       "wireframe": "wireframes/snapflingbehavior-snapflingbehaviorsnapposition.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1505,
+      "bodyLine": 1545,
       "sourceDirectory": "catalog",
       "sourceFunction": "SnapFlingBehaviorSnapPositionPreview"
     },
@@ -11004,7 +11416,8 @@
           "height": 394,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/style-simplestylesample__ideal__default",
           "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.SimpleStyleSamplePreview",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/style-simplestylesample__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -11027,7 +11440,7 @@
       "wireframe": "wireframes/style-simplestylesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1461,
+      "bodyLine": 1501,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleStyleSamplePreview"
     },
@@ -11042,7 +11455,8 @@
           "height": 394,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/style-styleanimationsample__ideal__default",
           "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.StyleAnimationSamplePreview",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/style-styleanimationsample__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -11065,7 +11479,7 @@
       "wireframe": "wireframes/style-styleanimationsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1553,
+      "bodyLine": 1597,
       "sourceDirectory": "catalog",
       "sourceFunction": "StyleAnimationSamplePreview"
     },
@@ -11104,7 +11518,7 @@
       "wireframe": "wireframes/style-styleforegroundbackgroundsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1557,
+      "bodyLine": 1601,
       "sourceDirectory": "catalog",
       "sourceFunction": "StyleForegroundBackgroundSamplePreview"
     },
@@ -11143,7 +11557,7 @@
       "wireframe": "wireframes/style-stylestatekeysample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1561,
+      "bodyLine": 1605,
       "sourceDirectory": "catalog",
       "sourceFunction": "StyleStateKeySamplePreview"
     },
@@ -11158,7 +11572,8 @@
           "height": 394,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/style-stylestatesample__ideal__default",
           "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.StyleStateSamplePreview",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/style-stylestatesample__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -11181,7 +11596,7 @@
       "wireframe": "wireframes/style-stylestatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1565,
+      "bodyLine": 1609,
       "sourceDirectory": "catalog",
       "sourceFunction": "StyleStateSamplePreview"
     },
@@ -11220,7 +11635,7 @@
       "wireframe": "wireframes/style-textstyletextmotionsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1677,
+      "bodyLine": 1725,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextStyleTextMotionSamplePreview"
     },
@@ -11298,7 +11713,7 @@
       "wireframe": "wireframes/textautosize-textautosizebasictextsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1601,
+      "bodyLine": 1649,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextAutoSizeBasicTextSamplePreview"
     },
@@ -11337,7 +11752,7 @@
       "wireframe": "wireframes/toggleable-toggleablesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1705,
+      "bodyLine": 1753,
       "sourceDirectory": "catalog",
       "sourceFunction": "ToggleableSamplePreview"
     },
@@ -11376,7 +11791,7 @@
       "wireframe": "wireframes/toggleable-tristatetoggleablesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1733,
+      "bodyLine": 1785,
       "sourceDirectory": "catalog",
       "sourceFunction": "TriStateToggleableSamplePreview"
     },
@@ -11415,7 +11830,7 @@
       "wireframe": "wireframes/transformable-transformableanimatebysample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1717,
+      "bodyLine": 1765,
       "sourceDirectory": "catalog",
       "sourceFunction": "TransformableAnimateBySamplePreview"
     },
@@ -11454,7 +11869,7 @@
       "wireframe": "wireframes/transformable-transformablesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1725,
+      "bodyLine": 1773,
       "sourceDirectory": "catalog",
       "sourceFunction": "TransformableSamplePreview"
     },
@@ -11493,7 +11908,7 @@
       "wireframe": "wireframes/transformable-transformablesampleinsidescroll.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1721,
+      "bodyLine": 1769,
       "sourceDirectory": "catalog",
       "sourceFunction": "TransformableSampleInsideScrollPreview"
     },
@@ -11688,7 +12103,7 @@
       "wireframe": "wireframes/transformgesture-detecttransformgestures.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 529,
+      "bodyLine": 525,
       "sourceDirectory": "catalog",
       "sourceFunction": "DetectTransformGesturesPreview"
     },
@@ -11727,7 +12142,7 @@
       "wireframe": "wireframes/aspectratio-simpleaspectratio.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1317,
+      "bodyLine": 1357,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleAspectRatioPreview"
     },
@@ -11795,7 +12210,7 @@
       "wireframe": "wireframes/box-simplebox.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1325,
+      "bodyLine": 1365,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleBoxPreview"
     },
@@ -11873,7 +12288,7 @@
       "wireframe": "wireframes/column-simplealignincolumn.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1309,
+      "bodyLine": 1349,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleAlignInColumnPreview"
     },
@@ -11912,7 +12327,7 @@
       "wireframe": "wireframes/column-simplecolumn.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1329,
+      "bodyLine": 1369,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleColumnPreview"
     },
@@ -11951,7 +12366,7 @@
       "wireframe": "wireframes/column-simplerelativetosiblings.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1425,
+      "bodyLine": 1465,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleRelativeToSiblingsPreview"
     },
@@ -11990,7 +12405,7 @@
       "wireframe": "wireframes/column-simplerelativetosiblingsincolumn.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1421,
+      "bodyLine": 1461,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleRelativeToSiblingsInColumnPreview"
     },
@@ -14052,7 +14467,7 @@
       "wireframe": "wireframes/flowcolumn-simpleflowcolumn.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1369,
+      "bodyLine": 1409,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowColumnPreview"
     },
@@ -14227,7 +14642,7 @@
       "wireframe": "wireframes/flowcolumn-simpleflowcolumn_equalwidth.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1357,
+      "bodyLine": 1397,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowColumn_EqualWidthPreview"
     },
@@ -14595,7 +15010,7 @@
       "wireframe": "wireframes/flowcolumn-simpleflowcolumnmaxlinesdynamicseemore.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1361,
+      "bodyLine": 1401,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowColumnMaxLinesDynamicSeeMorePreview"
     },
@@ -14979,7 +15394,7 @@
       "wireframe": "wireframes/flowcolumn-simpleflowcolumnmaxlineswithseemore.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1365,
+      "bodyLine": 1405,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowColumnMaxLinesWithSeeMorePreview"
     },
@@ -15678,7 +16093,7 @@
       "wireframe": "wireframes/flowcolumn-simpleflowcolumnwithmaxwidth.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1373,
+      "bodyLine": 1413,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowColumnWithMaxWidthPreview"
     },
@@ -16033,7 +16448,7 @@
       "wireframe": "wireframes/flowrow-simpleflowrow.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1389,
+      "bodyLine": 1429,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowRowPreview"
     },
@@ -16208,7 +16623,7 @@
       "wireframe": "wireframes/flowrow-simpleflowrow_equalheight.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1377,
+      "bodyLine": 1417,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowRow_EqualHeightPreview"
     },
@@ -16862,7 +17277,7 @@
       "wireframe": "wireframes/flowrow-simpleflowrowmaxlinesdynamicseemore.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1381,
+      "bodyLine": 1421,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowRowMaxLinesDynamicSeeMorePreview"
     },
@@ -17232,7 +17647,7 @@
       "wireframe": "wireframes/flowrow-simpleflowrowmaxlineswithseemore.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1385,
+      "bodyLine": 1425,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowRowMaxLinesWithSeeMorePreview"
     },
@@ -17917,7 +18332,7 @@
       "wireframe": "wireframes/flowrow-simpleflowrowwithmaxheight.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1393,
+      "bodyLine": 1433,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFlowRowWithMaxHeightPreview"
     },
@@ -18564,7 +18979,7 @@
       "wireframe": "wireframes/grid-simplegrid.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1397,
+      "bodyLine": 1437,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleGridPreview"
     },
@@ -18603,7 +19018,7 @@
       "wireframe": "wireframes/intrinsic-matchparentdividerforaspectratio.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 909,
+      "bodyLine": 921,
       "sourceDirectory": "catalog",
       "sourceFunction": "MatchParentDividerForAspectRatioPreview"
     },
@@ -18642,7 +19057,7 @@
       "wireframe": "wireframes/intrinsic-matchparentdividerfortext.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 913,
+      "bodyLine": 925,
       "sourceDirectory": "catalog",
       "sourceFunction": "MatchParentDividerForTextPreview"
     },
@@ -18681,7 +19096,7 @@
       "wireframe": "wireframes/intrinsic-samewidthboxes.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1213,
+      "bodyLine": 1249,
       "sourceDirectory": "catalog",
       "sourceFunction": "SameWidthBoxesPreview"
     },
@@ -18720,7 +19135,7 @@
       "wireframe": "wireframes/intrinsic-samewidthtextboxes.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1217,
+      "bodyLine": 1253,
       "sourceDirectory": "catalog",
       "sourceFunction": "SameWidthTextBoxesPreview"
     },
@@ -18837,7 +19252,7 @@
       "wireframe": "wireframes/layoutoffset-offsetmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1021,
+      "bodyLine": 1037,
       "sourceDirectory": "catalog",
       "sourceFunction": "OffsetModifierPreview"
     },
@@ -18876,7 +19291,7 @@
       "wireframe": "wireframes/layoutoffset-offsetpxmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1025,
+      "bodyLine": 1041,
       "sourceDirectory": "catalog",
       "sourceFunction": "OffsetPxModifierPreview"
     },
@@ -18984,7 +19399,7 @@
       "wireframe": "wireframes/layoutpadding-paddingallmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1077,
+      "bodyLine": 1093,
       "sourceDirectory": "catalog",
       "sourceFunction": "PaddingAllModifierPreview"
     },
@@ -19038,7 +19453,7 @@
       "wireframe": "wireframes/layoutpadding-paddingmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1093,
+      "bodyLine": 1109,
       "sourceDirectory": "catalog",
       "sourceFunction": "PaddingModifierPreview"
     },
@@ -19092,7 +19507,7 @@
       "wireframe": "wireframes/layoutpadding-paddingvaluesmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1097,
+      "bodyLine": 1113,
       "sourceDirectory": "catalog",
       "sourceFunction": "PaddingValuesModifierPreview"
     },
@@ -19146,7 +19561,7 @@
       "wireframe": "wireframes/layoutpadding-symmetricpaddingmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1589,
+      "bodyLine": 1633,
       "sourceDirectory": "catalog",
       "sourceFunction": "SymmetricPaddingModifierPreview"
     },
@@ -19185,7 +19600,7 @@
       "wireframe": "wireframes/relativepaddingfrom-paddingfrombaselinesampledp.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1081,
+      "bodyLine": 1097,
       "sourceDirectory": "catalog",
       "sourceFunction": "PaddingFromBaselineSampleDpPreview"
     },
@@ -19224,7 +19639,7 @@
       "wireframe": "wireframes/relativepaddingfrom-paddingfrombaselinesampletextunit.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1085,
+      "bodyLine": 1101,
       "sourceDirectory": "catalog",
       "sourceFunction": "PaddingFromBaselineSampleTextUnitPreview"
     },
@@ -19263,7 +19678,7 @@
       "wireframe": "wireframes/relativepaddingfrom-paddingfromsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1089,
+      "bodyLine": 1105,
       "sourceDirectory": "catalog",
       "sourceFunction": "PaddingFromSamplePreview"
     },
@@ -19302,7 +19717,7 @@
       "wireframe": "wireframes/row-simplealignbyinrow.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1305,
+      "bodyLine": 1345,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleAlignByInRowPreview"
     },
@@ -19341,7 +19756,7 @@
       "wireframe": "wireframes/row-simplealigninrow.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1313,
+      "bodyLine": 1353,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleAlignInRowPreview"
     },
@@ -19380,7 +19795,7 @@
       "wireframe": "wireframes/row-simplerow.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1441,
+      "bodyLine": 1481,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleRowPreview"
     },
@@ -19419,7 +19834,7 @@
       "wireframe": "wireframes/sizemodifier-defaultminsizesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 493,
+      "bodyLine": 489,
       "sourceDirectory": "catalog",
       "sourceFunction": "DefaultMinSizeSamplePreview"
     },
@@ -19575,7 +19990,7 @@
       "wireframe": "wireframes/sizemodifier-simplefillheightmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1345,
+      "bodyLine": 1385,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFillHeightModifierPreview"
     },
@@ -19614,7 +20029,7 @@
       "wireframe": "wireframes/sizemodifier-simplefillmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1349,
+      "bodyLine": 1389,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFillModifierPreview"
     },
@@ -19653,7 +20068,7 @@
       "wireframe": "wireframes/sizemodifier-simplefillwidthmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1353,
+      "bodyLine": 1393,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFillWidthModifierPreview"
     },
@@ -19692,7 +20107,7 @@
       "wireframe": "wireframes/sizemodifier-simpleheightmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1401,
+      "bodyLine": 1441,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleHeightModifierPreview"
     },
@@ -19731,7 +20146,7 @@
       "wireframe": "wireframes/sizemodifier-simplerequiredheightmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1429,
+      "bodyLine": 1469,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleRequiredHeightModifierPreview"
     },
@@ -19770,7 +20185,7 @@
       "wireframe": "wireframes/sizemodifier-simplerequiredsizemodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1433,
+      "bodyLine": 1473,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleRequiredSizeModifierPreview"
     },
@@ -19809,7 +20224,7 @@
       "wireframe": "wireframes/sizemodifier-simplerequiredwidthmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1437,
+      "bodyLine": 1477,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleRequiredWidthModifierPreview"
     },
@@ -19848,7 +20263,7 @@
       "wireframe": "wireframes/sizemodifier-simplesizemodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1449,
+      "bodyLine": 1489,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleSizeModifierPreview"
     },
@@ -19887,7 +20302,7 @@
       "wireframe": "wireframes/sizemodifier-simplesizemodifierwithdpsize.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1453,
+      "bodyLine": 1493,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleSizeModifierWithDpSizePreview"
     },
@@ -19926,7 +20341,7 @@
       "wireframe": "wireframes/sizemodifier-simplewidthmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1477,
+      "bodyLine": 1517,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleWidthModifierPreview"
     },
@@ -19965,7 +20380,7 @@
       "wireframe": "wireframes/sizemodifier-simplewrapcontentalignedmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1481,
+      "bodyLine": 1521,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleWrapContentAlignedModifierPreview"
     },
@@ -20004,7 +20419,7 @@
       "wireframe": "wireframes/sizemodifier-simplewrapcontenthorizontallyalignedmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1485,
+      "bodyLine": 1525,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleWrapContentHorizontallyAlignedModifierPreview"
     },
@@ -20043,7 +20458,7 @@
       "wireframe": "wireframes/sizemodifier-simplewrapcontentverticallyalignedmodifier.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1489,
+      "bodyLine": 1529,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleWrapContentVerticallyAlignedModifierPreview"
     },
@@ -20082,7 +20497,7 @@
       "wireframe": "wireframes/spacer-spacerexample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1517,
+      "bodyLine": 1557,
       "sourceDirectory": "catalog",
       "sourceFunction": "SpacerExamplePreview"
     },
@@ -20121,7 +20536,7 @@
       "wireframe": "wireframes/visiblemodifier-visiblemodifiersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1753,
+      "bodyLine": 1809,
       "sourceDirectory": "catalog",
       "sourceFunction": "VisibleModifierSamplePreview"
     },
@@ -20824,7 +21239,8 @@
           "height": 263,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/drawmodifier-drawmodifiernodesample__ideal__default",
           "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.DrawModifierNodeSamplePreview",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/drawmodifier-drawmodifiernodesample__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -21794,7 +22210,7 @@
       "wireframe": "wireframes/focus-movefocussample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 989,
+      "bodyLine": 1005,
       "sourceDirectory": "catalog",
       "sourceFunction": "MoveFocusSamplePreview"
     },
@@ -21833,7 +22249,7 @@
       "wireframe": "wireframes/focus-requestfocussample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1197,
+      "bodyLine": 1225,
       "sourceDirectory": "catalog",
       "sourceFunction": "RequestFocusSamplePreview"
     },
@@ -21994,7 +22410,7 @@
       "wireframe": "wireframes/focus-restorefocussample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1201,
+      "bodyLine": 1229,
       "sourceDirectory": "catalog",
       "sourceFunction": "RestoreFocusSamplePreview"
     },
@@ -22308,7 +22724,7 @@
       "wireframe": "wireframes/focusawareinput-prerotaryeventsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1145,
+      "bodyLine": 1173,
       "sourceDirectory": "catalog",
       "sourceFunction": "PreRotaryEventSamplePreview"
     },
@@ -22347,7 +22763,7 @@
       "wireframe": "wireframes/focusawareinput-rotaryeventsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1205,
+      "bodyLine": 1233,
       "sourceDirectory": "catalog",
       "sourceFunction": "RotaryEventSamplePreview"
     },
@@ -23014,7 +23430,7 @@
       "wireframe": "wireframes/lookaheadscope-lookaheadlayoutcoordinatessample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 901,
+      "bodyLine": 913,
       "sourceDirectory": "catalog",
       "sourceFunction": "LookaheadLayoutCoordinatesSamplePreview"
     },
@@ -23053,7 +23469,7 @@
       "wireframe": "wireframes/modifier-delegatednodesampleexplicit.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 497,
+      "bodyLine": 493,
       "sourceDirectory": "catalog",
       "sourceFunction": "DelegatedNodeSampleExplicitPreview"
     },
@@ -23092,7 +23508,7 @@
       "wireframe": "wireframes/modifier-delegatednodesampleimplicit.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 501,
+      "bodyLine": 497,
       "sourceDirectory": "catalog",
       "sourceFunction": "DelegatedNodeSampleImplicitPreview"
     },
@@ -23287,7 +23703,7 @@
       "wireframe": "wireframes/modifier-modifierfactorysample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 945,
+      "bodyLine": 957,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierFactorySamplePreview"
     },
@@ -23326,7 +23742,7 @@
       "wireframe": "wireframes/modifier-modifiernodecoroutinescopesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 965,
+      "bodyLine": 977,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierNodeCoroutineScopeSamplePreview"
     },
@@ -23365,7 +23781,7 @@
       "wireframe": "wireframes/modifier-modifiernodeelementsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 969,
+      "bodyLine": 981,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierNodeElementSamplePreview"
     },
@@ -23404,7 +23820,7 @@
       "wireframe": "wireframes/modifier-modifiernoderesetsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 973,
+      "bodyLine": 985,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierNodeResetSamplePreview"
     },
@@ -23443,7 +23859,7 @@
       "wireframe": "wireframes/modifier-modifierparametersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 977,
+      "bodyLine": 989,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierParameterSamplePreview"
     },
@@ -23498,7 +23914,7 @@
       "wireframe": "wireframes/modifier-modifierusagesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 981,
+      "bodyLine": 993,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierUsageSamplePreview"
     },
@@ -23537,7 +23953,7 @@
       "wireframe": "wireframes/modifier-pointerinputmodifiernodesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1141,
+      "bodyLine": 1161,
       "sourceDirectory": "catalog",
       "sourceFunction": "PointerInputModifierNodeSamplePreview"
     },
@@ -23576,7 +23992,7 @@
       "wireframe": "wireframes/modifier-semanticsmodifiernodesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1297,
+      "bodyLine": 1337,
       "sourceDirectory": "catalog",
       "sourceFunction": "SemanticsModifierNodeSamplePreview"
     },
@@ -23681,7 +24097,7 @@
       "wireframe": "wireframes/modifierlocal-modifierlocalchildparentcommunicationinterlayoutnodesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 949,
+      "bodyLine": 961,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierLocalChildParentCommunicationInterLayoutNodeSamplePreview"
     },
@@ -23708,7 +24124,7 @@
       "wireframe": "wireframes/modifierlocal-modifierlocalchildparentcommunicationwithinlayoutnodesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 953,
+      "bodyLine": 965,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierLocalChildParentCommunicationWithinLayoutNodeSamplePreview"
     },
@@ -23747,7 +24163,7 @@
       "wireframe": "wireframes/modifierlocal-modifierlocalparentchildcommunicationinterlayoutnodesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 957,
+      "bodyLine": 969,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierLocalParentChildCommunicationInterLayoutNodeSamplePreview"
     },
@@ -23786,7 +24202,7 @@
       "wireframe": "wireframes/modifierlocal-modifierlocalparentchildcommunicationwithinlayoutnodesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 961,
+      "bodyLine": 973,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModifierLocalParentChildCommunicationWithinLayoutNodeSamplePreview"
     },
@@ -24079,7 +24495,7 @@
       "wireframe": "wireframes/nestedscroll-nestedscrollconnectionsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1005,
+      "bodyLine": 1021,
       "sourceDirectory": "catalog",
       "sourceFunction": "NestedScrollConnectionSamplePreview"
     },
@@ -24118,7 +24534,7 @@
       "wireframe": "wireframes/nestedscroll-nestedscrolldispatchersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1009,
+      "bodyLine": 1025,
       "sourceDirectory": "catalog",
       "sourceFunction": "NestedScrollDispatcherSamplePreview"
     },
@@ -24348,7 +24764,7 @@
       "wireframe": "wireframes/ongloballypositioned-ongloballypositioned.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1037,
+      "bodyLine": 1053,
       "sourceDirectory": "catalog",
       "sourceFunction": "OnGloballyPositionedPreview"
     },
@@ -24402,7 +24818,7 @@
       "wireframe": "wireframes/onplaced-onplaced.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1041,
+      "bodyLine": 1057,
       "sourceDirectory": "catalog",
       "sourceFunction": "OnPlacedPreview"
     },
@@ -24555,7 +24971,7 @@
       "wireframe": "wireframes/pointericon-pointericonsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1137,
+      "bodyLine": 1157,
       "sourceDirectory": "catalog",
       "sourceFunction": "PointerIconSamplePreview"
     },
@@ -24623,7 +25039,7 @@
       "wireframe": "wireframes/pointericon-stylushovericonsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1569,
+      "bodyLine": 1613,
       "sourceDirectory": "catalog",
       "sourceFunction": "StylusHoverIconSamplePreview"
     },
@@ -24959,7 +25375,7 @@
       "wireframe": "wireframes/rotate-rotatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1209,
+      "bodyLine": 1237,
       "sourceDirectory": "catalog",
       "sourceFunction": "RotateSamplePreview"
     },
@@ -24998,7 +25414,7 @@
       "wireframe": "wireframes/scale-scalenonuniformsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1237,
+      "bodyLine": 1277,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScaleNonUniformSamplePreview"
     },
@@ -25037,7 +25453,7 @@
       "wireframe": "wireframes/scale-scaleuniformsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1241,
+      "bodyLine": 1281,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScaleUniformSamplePreview"
     },
@@ -25340,7 +25756,7 @@
       "wireframe": "wireframes/shadow-shadowsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1301,
+      "bodyLine": 1341,
       "sourceDirectory": "catalog",
       "sourceFunction": "ShadowSamplePreview"
     },
@@ -25355,7 +25771,8 @@
           "height": 295,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/softwarekeyboardcontroller-softwarekeyboardcontrollersample__ideal__default",
           "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.SoftwareKeyboardControllerSamplePreview",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/softwarekeyboardcontroller-softwarekeyboardcontrollersample__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -25410,7 +25827,7 @@
       "wireframe": "wireframes/softwarekeyboardcontroller-softwarekeyboardcontrollersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1509,
+      "bodyLine": 1549,
       "sourceDirectory": "catalog",
       "sourceFunction": "SoftwareKeyboardControllerSamplePreview"
     },
@@ -25508,9 +25925,23 @@
           "variant": "ideal",
           "path": "images/taskdispatchers-taskdispatcherssample/ideal__default.png",
           "state": "default",
-          "width": 400,
+          "width": 448,
           "height": 43,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/taskdispatchers-taskdispatcherssample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.TaskDispatchersSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/taskdispatchers-taskdispatcherssample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/taskdispatchers-taskdispatcherssample/ideal__default__platform-android.png",
+          "state": "default",
+          "width": 400,
+          "height": 43,
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/taskdispatchers-taskdispatcherssample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -25518,13 +25949,13 @@
       "redlines": [],
       "section": "UI",
       "group": "TaskDispatchers",
-      "caption": "`TaskDispatchersSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`TaskDispatchersSample` — desktop and Android.",
       "wireframe": "wireframes/taskdispatchers-taskdispatcherssample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 2343,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "TaskDispatchersSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 1637,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "TaskDispatchersSamplePreview"
     },
     {
       "componentId": "WindowInsetsRulers/InsetsRulersAlphaSample",
@@ -25600,7 +26031,7 @@
       "wireframe": "wireframes/windowinsetsrulers-maximumsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 921,
+      "bodyLine": 933,
       "sourceDirectory": "catalog",
       "sourceFunction": "MaximumSamplePreview"
     },
@@ -25638,7 +26069,7 @@
       "wireframe": "wireframes/windowinsetsrulers-sourceandtargetinsetssample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1513,
+      "bodyLine": 1553,
       "sourceDirectory": "catalog",
       "sourceFunction": "SourceAndTargetInsetsSamplePreview"
     },
@@ -25677,7 +26108,7 @@
       "wireframe": "wireframes/windowinsetsrulers-windowinsetsrulerssample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1757,
+      "bodyLine": 1813,
       "sourceDirectory": "catalog",
       "sourceFunction": "WindowInsetsRulersSamplePreview"
     },
@@ -25732,7 +26163,7 @@
       "wireframe": "wireframes/zindexmodifier-zindexmodifiersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1761,
+      "bodyLine": 1817,
       "sourceDirectory": "catalog",
       "sourceFunction": "ZIndexModifierSamplePreview"
     },
@@ -25959,7 +26390,7 @@
       "wireframe": "wireframes/meshgradient-meshgradientpaintersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 933,
+      "bodyLine": 945,
       "sourceDirectory": "catalog",
       "sourceFunction": "MeshGradientPainterSamplePreview"
     },
@@ -25997,7 +26428,7 @@
       "wireframe": "wireframes/patheffect-stampedpatheffectsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1533,
+      "bodyLine": 1573,
       "sourceDirectory": "catalog",
       "sourceFunction": "StampedPathEffectSamplePreview"
     },
@@ -26774,9 +27205,23 @@
           "variant": "ideal",
           "path": "images/lineheightstyle-lineheightstyleperlinesample/ideal__default.png",
           "state": "default",
+          "width": 861,
+          "height": 189,
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lineheightstyle-lineheightstyleperlinesample__ideal__default",
+          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.LineHeightStylePerLineSamplePreview",
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/lineheightstyle-lineheightstyleperlinesample__ideal__default.svg"
+        },
+        {
+          "variant": "ideal",
+          "path": "images/lineheightstyle-lineheightstyleperlinesample/ideal__default__platform-android.png",
+          "state": "default",
           "width": 806,
           "height": 249,
-          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lineheightstyle-lineheightstyleperlinesample__ideal__default",
+          "props": {
+            "platform": "android"
+          },
+          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/lineheightstyle-lineheightstyleperlinesample__ideal__default__platform-android",
           "density": 2.625
         }
       ],
@@ -26784,13 +27229,13 @@
       "redlines": [],
       "section": "Text",
       "group": "LineHeightStyle",
-      "caption": "`LineHeightStylePerLineSample` — Android only (AndroidX snapshot build 16855585).",
+      "caption": "`LineHeightStylePerLineSample` — desktop and Android.",
       "wireframe": "wireframes/lineheightstyle-lineheightstyleperlinesample.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/android/AndroidSamplePreviews.kt",
-      "sourceModule": ":catalog-android",
-      "bodyLine": 1455,
-      "sourceDirectory": "catalog-android",
-      "sourceFunction": "LineHeightStylePerLineSampleAndroidPreview"
+      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
+      "sourceModule": ":catalog",
+      "bodyLine": 897,
+      "sourceDirectory": "catalog",
+      "sourceFunction": "LineHeightStylePerLineSamplePreview"
     },
     {
       "componentId": "ParagraphStyle/ParagraphStyleAnnotatedStringsSample",
@@ -26827,7 +27272,7 @@
       "wireframe": "wireframes/paragraphstyle-paragraphstyleannotatedstringssample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1109,
+      "bodyLine": 1125,
       "sourceDirectory": "catalog",
       "sourceFunction": "ParagraphStyleAnnotatedStringsSamplePreview"
     },
@@ -26866,7 +27311,7 @@
       "wireframe": "wireframes/paragraphstyle-paragraphstylesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1113,
+      "bodyLine": 1129,
       "sourceDirectory": "catalog",
       "sourceFunction": "ParagraphStyleSamplePreview"
     },
@@ -26905,7 +27350,7 @@
       "wireframe": "wireframes/spanstyle-spanstylebrushsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1521,
+      "bodyLine": 1561,
       "sourceDirectory": "catalog",
       "sourceFunction": "SpanStyleBrushSamplePreview"
     },
@@ -26944,7 +27389,7 @@
       "wireframe": "wireframes/spanstyle-spanstylesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1525,
+      "bodyLine": 1565,
       "sourceDirectory": "catalog",
       "sourceFunction": "SpanStyleSamplePreview"
     },
@@ -26983,7 +27428,7 @@
       "wireframe": "wireframes/textdecoration-textdecorationcombinedsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1609,
+      "bodyLine": 1657,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextDecorationCombinedSamplePreview"
     },
@@ -27022,7 +27467,7 @@
       "wireframe": "wireframes/textdecoration-textdecorationlinethroughsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1613,
+      "bodyLine": 1661,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextDecorationLineThroughSamplePreview"
     },
@@ -27061,7 +27506,7 @@
       "wireframe": "wireframes/textdecoration-textdecorationunderlinesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1617,
+      "bodyLine": 1665,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextDecorationUnderlineSamplePreview"
     },
@@ -27100,7 +27545,7 @@
       "wireframe": "wireframes/textmotion-textmotionsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1649,
+      "bodyLine": 1697,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextMotionSamplePreview"
     },
@@ -27139,7 +27584,7 @@
       "wireframe": "wireframes/textoverflow-textoverflowclipsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1653,
+      "bodyLine": 1701,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextOverflowClipSamplePreview"
     },
@@ -27178,7 +27623,7 @@
       "wireframe": "wireframes/textoverflow-textoverflowellipsissample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1657,
+      "bodyLine": 1705,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextOverflowEllipsisSamplePreview"
     },
@@ -27217,7 +27662,7 @@
       "wireframe": "wireframes/textoverflow-textoverflowvisiblefixedsizesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1661,
+      "bodyLine": 1709,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextOverflowVisibleFixedSizeSamplePreview"
     },
@@ -27256,7 +27701,7 @@
       "wireframe": "wireframes/textoverflow-textoverflowvisibleminheightsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1665,
+      "bodyLine": 1713,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextOverflowVisibleMinHeightSamplePreview"
     },
@@ -27295,7 +27740,7 @@
       "wireframe": "wireframes/textstyle-textstylebrushsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1669,
+      "bodyLine": 1717,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextStyleBrushSamplePreview"
     },
@@ -27334,7 +27779,7 @@
       "wireframe": "wireframes/textstyle-textstylesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1673,
+      "bodyLine": 1721,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextStyleSamplePreview"
     },
@@ -27426,7 +27871,7 @@
       "wireframe": "wireframes/dp-topxsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1713,
+      "bodyLine": 1761,
       "sourceDirectory": "catalog",
       "sourceFunction": "ToPxSamplePreview"
     },
@@ -28540,7 +28985,7 @@
       "wireframe": "wireframes/lookaheadanimationvisualdebug-lookaheadanimationvisualdebuggingsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 897,
+      "bodyLine": 909,
       "sourceDirectory": "catalog",
       "sourceFunction": "LookaheadAnimationVisualDebuggingSamplePreview"
     },
@@ -29723,7 +30168,7 @@
       "wireframe": "wireframes/keyframeswithsplinebuilder-periodickeyframeswithsplines.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1125,
+      "bodyLine": 1141,
       "sourceDirectory": "catalog",
       "sourceFunction": "PeriodicKeyframesWithSplinesPreview"
     },
@@ -29762,7 +30207,7 @@
       "wireframe": "wireframes/patheasing-patheasingsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1121,
+      "bodyLine": 1137,
       "sourceDirectory": "catalog",
       "sourceFunction": "PathEasingSamplePreview"
     },
@@ -30322,7 +30767,7 @@
       "wireframe": "wireframes/effect-delegatedstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 505,
+      "bodyLine": 501,
       "sourceDirectory": "catalog",
       "sourceFunction": "DelegatedStateSamplePreview"
     },
@@ -30361,7 +30806,7 @@
       "wireframe": "wireframes/effect-derivedstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 509,
+      "bodyLine": 505,
       "sourceDirectory": "catalog",
       "sourceFunction": "DerivedStateSamplePreview"
     },
@@ -30432,7 +30877,7 @@
       "wireframe": "wireframes/effect-destructuredstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 513,
+      "bodyLine": 509,
       "sourceDirectory": "catalog",
       "sourceFunction": "DestructuredStateSamplePreview"
     },
@@ -30503,7 +30948,7 @@
       "wireframe": "wireframes/effect-simplestatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1457,
+      "bodyLine": 1497,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleStateSamplePreview"
     },
@@ -30542,7 +30987,7 @@
       "wireframe": "wireframes/key-locallyuniquekeys.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 893,
+      "bodyLine": 905,
       "sourceDirectory": "catalog",
       "sourceFunction": "LocallyUniqueKeysPreview"
     },
@@ -30581,7 +31026,7 @@
       "wireframe": "wireframes/key-morecorrectuniquekeys.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 985,
+      "bodyLine": 997,
       "sourceDirectory": "catalog",
       "sourceFunction": "MoreCorrectUniqueKeysPreview"
     },
@@ -30620,7 +31065,7 @@
       "wireframe": "wireframes/key-notalwaysuniquekeys.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1013,
+      "bodyLine": 1029,
       "sourceDirectory": "catalog",
       "sourceFunction": "NotAlwaysUniqueKeysPreview"
     },
@@ -30659,7 +31104,7 @@
       "wireframe": "wireframes/remembersaveable-remembersaveable.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1177,
+      "bodyLine": 1205,
       "sourceDirectory": "catalog",
       "sourceFunction": "RememberSaveablePreview"
     },
@@ -30698,7 +31143,7 @@
       "wireframe": "wireframes/remembersaveable-remembersaveablecustomsaver.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1173,
+      "bodyLine": 1201,
       "sourceDirectory": "catalog",
       "sourceFunction": "RememberSaveableCustomSaverPreview"
     },
@@ -30737,7 +31182,7 @@
       "wireframe": "wireframes/remembersaveable-remembersaveablewithmutablestate.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1185,
+      "bodyLine": 1213,
       "sourceDirectory": "catalog",
       "sourceFunction": "RememberSaveableWithMutableStatePreview"
     },
@@ -30776,7 +31221,7 @@
       "wireframe": "wireframes/remembersaveable-remembersaveablewithmutablestateandcustomsaver.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1181,
+      "bodyLine": 1209,
       "sourceDirectory": "catalog",
       "sourceFunction": "RememberSaveableWithMutableStateAndCustomSaverPreview"
     },
@@ -30815,7 +31260,7 @@
       "wireframe": "wireframes/remembersaveable-remembersaveablewithserializer.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1193,
+      "bodyLine": 1221,
       "sourceDirectory": "catalog",
       "sourceFunction": "RememberSaveableWithSerializerPreview"
     },
@@ -30854,7 +31299,7 @@
       "wireframe": "wireframes/remembersaveable-remembersaveablewithserializerandmutablestate.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1189,
+      "bodyLine": 1217,
       "sourceDirectory": "catalog",
       "sourceFunction": "RememberSaveableWithSerializerAndMutableStatePreview"
     },
@@ -30939,7 +31384,7 @@
       "wireframe": "wireframes/saveablestateholder-simplenavigationwithsaveablestatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1413,
+      "bodyLine": 1453,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleNavigationWithSaveableStateSamplePreview"
     },
@@ -31017,7 +31462,7 @@
       "wireframe": "wireframes/saver-listsaversample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 889,
+      "bodyLine": 901,
       "sourceDirectory": "catalog",
       "sourceFunction": "ListSaverSamplePreview"
     },
@@ -31056,7 +31501,7 @@
       "wireframe": "wireframes/saver-mapsaversample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 905,
+      "bodyLine": 917,
       "sourceDirectory": "catalog",
       "sourceFunction": "MapSaverSamplePreview"
     },
@@ -31234,7 +31679,7 @@
       "wireframe": "wireframes/appbar-simplebottomappbar.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1321,
+      "bodyLine": 1361,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleBottomAppBarPreview"
     },
@@ -31334,7 +31779,7 @@
       "wireframe": "wireframes/appbar-simpletopappbar.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1469,
+      "bodyLine": 1509,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleTopAppBarPreview"
     },
@@ -32227,7 +32672,7 @@
       "wireframe": "wireframes/button-outlinedbuttonsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1045,
+      "bodyLine": 1061,
       "sourceDirectory": "catalog",
       "sourceFunction": "OutlinedButtonSamplePreview"
     },
@@ -32298,7 +32743,7 @@
       "wireframe": "wireframes/button-textbuttonsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1605,
+      "bodyLine": 1653,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextButtonSamplePreview"
     },
@@ -33446,7 +33891,7 @@
       "wireframe": "wireframes/chip-outlinedchipwithiconsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1049,
+      "bodyLine": 1065,
       "sourceDirectory": "catalog",
       "sourceFunction": "OutlinedChipWithIconSamplePreview"
     },
@@ -33517,7 +33962,7 @@
       "wireframe": "wireframes/chip-outlinedfilterchipsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1053,
+      "bodyLine": 1069,
       "sourceDirectory": "catalog",
       "sourceFunction": "OutlinedFilterChipSamplePreview"
     },
@@ -33794,7 +34239,7 @@
       "wireframe": "wireframes/drawer-modaldrawersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 941,
+      "bodyLine": 953,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModalDrawerSamplePreview"
     },
@@ -34080,7 +34525,7 @@
       "wireframe": "wireframes/floatingactionbutton-simpleextendedfabnoicon.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1333,
+      "bodyLine": 1373,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleExtendedFabNoIconPreview"
     },
@@ -34151,7 +34596,7 @@
       "wireframe": "wireframes/floatingactionbutton-simpleextendedfabwithicon.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1337,
+      "bodyLine": 1377,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleExtendedFabWithIconPreview"
     },
@@ -34222,7 +34667,7 @@
       "wireframe": "wireframes/floatingactionbutton-simplefab.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1341,
+      "bodyLine": 1381,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleFabPreview"
     },
@@ -34471,7 +34916,7 @@
       "wireframe": "wireframes/list-onelinelistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1029,
+      "bodyLine": 1045,
       "sourceDirectory": "catalog",
       "sourceFunction": "OneLineListItemsPreview"
     },
@@ -34510,7 +34955,7 @@
       "wireframe": "wireframes/list-onelinertlltrlistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1033,
+      "bodyLine": 1049,
       "sourceDirectory": "catalog",
       "sourceFunction": "OneLineRtlLtrListItemsPreview"
     },
@@ -34549,7 +34994,7 @@
       "wireframe": "wireframes/list-threelinelistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1697,
+      "bodyLine": 1745,
       "sourceDirectory": "catalog",
       "sourceFunction": "ThreeLineListItemsPreview"
     },
@@ -34588,7 +35033,7 @@
       "wireframe": "wireframes/list-threelinertlltrlistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1701,
+      "bodyLine": 1749,
       "sourceDirectory": "catalog",
       "sourceFunction": "ThreeLineRtlLtrListItemsPreview"
     },
@@ -34627,7 +35072,7 @@
       "wireframe": "wireframes/list-twolinelistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1737,
+      "bodyLine": 1789,
       "sourceDirectory": "catalog",
       "sourceFunction": "TwoLineListItemsPreview"
     },
@@ -34666,7 +35111,7 @@
       "wireframe": "wireframes/list-twolinertlltrlistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1741,
+      "bodyLine": 1793,
       "sourceDirectory": "catalog",
       "sourceFunction": "TwoLineRtlLtrListItemsPreview"
     },
@@ -34726,7 +35171,7 @@
       "wireframe": "wireframes/menu-menusample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 925,
+      "bodyLine": 937,
       "sourceDirectory": "catalog",
       "sourceFunction": "MenuSamplePreview"
     },
@@ -34786,7 +35231,7 @@
       "wireframe": "wireframes/menu-menuwithscrollstatesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 929,
+      "bodyLine": 941,
       "sourceDirectory": "catalog",
       "sourceFunction": "MenuWithScrollStateSamplePreview"
     },
@@ -34886,7 +35331,7 @@
       "wireframe": "wireframes/modalbottomsheet-modalbottomsheetsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 937,
+      "bodyLine": 949,
       "sourceDirectory": "catalog",
       "sourceFunction": "ModalBottomSheetSamplePreview"
     },
@@ -35116,7 +35561,7 @@
       "wireframe": "wireframes/navigationrail-navigationrailbottomalignsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 993,
+      "bodyLine": 1009,
       "sourceDirectory": "catalog",
       "sourceFunction": "NavigationRailBottomAlignSamplePreview"
     },
@@ -35231,7 +35676,7 @@
       "wireframe": "wireframes/navigationrail-navigationrailsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 997,
+      "bodyLine": 1013,
       "sourceDirectory": "catalog",
       "sourceFunction": "NavigationRailSamplePreview"
     },
@@ -35346,7 +35791,7 @@
       "wireframe": "wireframes/navigationrail-navigationrailwithonlyselectedlabelssample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1001,
+      "bodyLine": 1017,
       "sourceDirectory": "catalog",
       "sourceFunction": "NavigationRailWithOnlySelectedLabelsSamplePreview"
     },
@@ -35502,7 +35947,7 @@
       "wireframe": "wireframes/progressindicator-linearprogressindicatorsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 885,
+      "bodyLine": 893,
       "sourceDirectory": "catalog",
       "sourceFunction": "LinearProgressIndicatorSamplePreview"
     },
@@ -35590,7 +36035,7 @@
       "wireframe": "wireframes/pullrefresh-pullrefreshindicatortransformsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1149,
+      "bodyLine": 1177,
       "sourceDirectory": "catalog",
       "sourceFunction": "PullRefreshIndicatorTransformSamplePreview"
     },
@@ -35639,7 +36084,7 @@
       "wireframe": "wireframes/pullrefresh-pullrefreshsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1153,
+      "bodyLine": 1181,
       "sourceDirectory": "catalog",
       "sourceFunction": "PullRefreshSamplePreview"
     },
@@ -35754,7 +36199,7 @@
       "wireframe": "wireframes/scaffold-scaffoldwithbottombarandcutout.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1221,
+      "bodyLine": 1257,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScaffoldWithBottomBarAndCutoutPreview"
     },
@@ -35825,7 +36270,7 @@
       "wireframe": "wireframes/scaffold-scaffoldwithcoroutinessnackbar.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1225,
+      "bodyLine": 1261,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScaffoldWithCoroutinesSnackbarPreview"
     },
@@ -35896,7 +36341,7 @@
       "wireframe": "wireframes/scaffold-scaffoldwithcustomsnackbar.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1229,
+      "bodyLine": 1265,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScaffoldWithCustomSnackbarPreview"
     },
@@ -35967,7 +36412,7 @@
       "wireframe": "wireframes/scaffold-scaffoldwithsimplesnackbar.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1233,
+      "bodyLine": 1269,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScaffoldWithSimpleSnackbarPreview"
     },
@@ -36073,7 +36518,7 @@
       "wireframe": "wireframes/scaffold-simplescaffoldwithtopbar.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1445,
+      "bodyLine": 1485,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleScaffoldWithTopBarPreview"
     },
@@ -36295,7 +36740,7 @@
       "wireframe": "wireframes/selectioncontrols-radiobuttonsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1157,
+      "bodyLine": 1185,
       "sourceDirectory": "catalog",
       "sourceFunction": "RadioButtonSamplePreview"
     },
@@ -36425,7 +36870,7 @@
       "wireframe": "wireframes/selectioncontrols-radiogroupsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1161,
+      "bodyLine": 1189,
       "sourceDirectory": "catalog",
       "sourceFunction": "RadioGroupSamplePreview"
     },
@@ -36510,7 +36955,7 @@
       "wireframe": "wireframes/selectioncontrols-switchsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1585,
+      "bodyLine": 1629,
       "sourceDirectory": "catalog",
       "sourceFunction": "SwitchSamplePreview"
     },
@@ -36656,7 +37101,7 @@
       "wireframe": "wireframes/selectioncontrols-tristatecheckboxsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1729,
+      "bodyLine": 1781,
       "sourceDirectory": "catalog",
       "sourceFunction": "TriStateCheckboxSamplePreview"
     },
@@ -36716,7 +37161,7 @@
       "wireframe": "wireframes/slider-rangeslidersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1165,
+      "bodyLine": 1193,
       "sourceDirectory": "catalog",
       "sourceFunction": "RangeSliderSamplePreview"
     },
@@ -36765,7 +37210,7 @@
       "wireframe": "wireframes/slider-slidersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1493,
+      "bodyLine": 1533,
       "sourceDirectory": "catalog",
       "sourceFunction": "SliderSamplePreview"
     },
@@ -36824,7 +37269,7 @@
       "wireframe": "wireframes/slider-steprangeslidersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1537,
+      "bodyLine": 1581,
       "sourceDirectory": "catalog",
       "sourceFunction": "StepRangeSliderSamplePreview"
     },
@@ -36872,7 +37317,7 @@
       "wireframe": "wireframes/slider-stepsslidersample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1541,
+      "bodyLine": 1585,
       "sourceDirectory": "catalog",
       "sourceFunction": "StepsSliderSamplePreview"
     },
@@ -36950,7 +37395,7 @@
       "wireframe": "wireframes/surface-selectablesurfacesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1273,
+      "bodyLine": 1313,
       "sourceDirectory": "catalog",
       "sourceFunction": "SelectableSurfaceSamplePreview"
     },
@@ -36989,7 +37434,7 @@
       "wireframe": "wireframes/surface-surfacesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1573,
+      "bodyLine": 1617,
       "sourceDirectory": "catalog",
       "sourceFunction": "SurfaceSamplePreview"
     },
@@ -37028,7 +37473,7 @@
       "wireframe": "wireframes/surface-toggleablesurfacesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1709,
+      "bodyLine": 1757,
       "sourceDirectory": "catalog",
       "sourceFunction": "ToggleableSurfaceSamplePreview"
     },
@@ -37067,7 +37512,7 @@
       "wireframe": "wireframes/swipeable-swipeablesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1577,
+      "bodyLine": 1621,
       "sourceDirectory": "catalog",
       "sourceFunction": "SwipeableSamplePreview"
     },
@@ -37215,7 +37660,7 @@
       "wireframe": "wireframes/swipetodismiss-swipetodismisslistitems.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1581,
+      "bodyLine": 1625,
       "sourceDirectory": "catalog",
       "sourceFunction": "SwipeToDismissListItemsPreview"
     },
@@ -37793,7 +38238,7 @@
       "wireframe": "wireframes/tab-leadingicontabs.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 881,
+      "bodyLine": 889,
       "sourceDirectory": "catalog",
       "sourceFunction": "LeadingIconTabsPreview"
     },
@@ -38049,7 +38494,7 @@
       "wireframe": "wireframes/tab-scrollingfancyindicatorcontainertabs.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1257,
+      "bodyLine": 1297,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScrollingFancyIndicatorContainerTabsPreview"
     },
@@ -38289,7 +38734,7 @@
       "wireframe": "wireframes/tab-scrollingtexttabs.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1261,
+      "bodyLine": 1301,
       "sourceDirectory": "catalog",
       "sourceFunction": "ScrollingTextTabsPreview"
     },
@@ -38389,7 +38834,7 @@
       "wireframe": "wireframes/tab-textandicontabs.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1593,
+      "bodyLine": 1641,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextAndIconTabsPreview"
     },
@@ -38489,7 +38934,7 @@
       "wireframe": "wireframes/tab-texttabs.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1681,
+      "bodyLine": 1729,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextTabsPreview"
     },
@@ -38504,7 +38949,8 @@
           "height": 43,
           "livePreview": "https://preview.coo.ee/compose-ui-samples/p/text-textwithlinks__ideal__default",
           "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.TextWithLinksPreview",
-          "density": 2.625
+          "density": 2.625,
+          "figmaSvg": "https://preview.coo.ee/compose-ui-samples/render/text-textwithlinks__ideal__default.svg"
         },
         {
           "variant": "ideal",
@@ -38527,71 +38973,9 @@
       "wireframe": "wireframes/text-textwithlinks.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1685,
+      "bodyLine": 1733,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextWithLinksPreview"
-    },
-    {
-      "componentId": "TextField/CustomOutlinedTextFieldBasedOnDecorationBox",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/textfield-customoutlinedtextfieldbasedondecorationbox/ideal__default.png",
-          "state": "default",
-          "width": 319,
-          "height": 126,
-          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/textfield-customoutlinedtextfieldbasedondecorationbox__ideal__default",
-          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.CustomOutlinedTextFieldBasedOnDecorationBoxPreview",
-          "density": 2.625
-        }
-      ],
-      "greenlines": [],
-      "redlines": [
-        {
-          "bounds": {
-            "x": 0,
-            "y": 0,
-            "width": 319,
-            "height": 126
-          },
-          "cornerRadius": 4
-        }
-      ],
-      "section": "Material",
-      "group": "TextField",
-      "caption": "`CustomOutlinedTextFieldBasedOnDecorationBox` — desktop only.",
-      "wireframe": "wireframes/textfield-customoutlinedtextfieldbasedondecorationbox.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
-      "sourceModule": ":catalog",
-      "bodyLine": 457,
-      "sourceDirectory": "catalog",
-      "sourceFunction": "CustomOutlinedTextFieldBasedOnDecorationBoxPreview"
-    },
-    {
-      "componentId": "TextField/CustomTextFieldBasedOnDecorationBox",
-      "images": [
-        {
-          "variant": "ideal",
-          "path": "images/textfield-customtextfieldbasedondecorationbox/ideal__default.png",
-          "state": "default",
-          "width": 319,
-          "height": 126,
-          "livePreview": "https://preview.coo.ee/compose-ui-samples/p/textfield-customtextfieldbasedondecorationbox__ideal__default",
-          "previewId": "ee.schimke.composeuisamples.SamplePreviewsKt.CustomTextFieldBasedOnDecorationBoxPreview",
-          "density": 2.625
-        }
-      ],
-      "greenlines": [],
-      "redlines": [],
-      "section": "Material",
-      "group": "TextField",
-      "caption": "`CustomTextFieldBasedOnDecorationBox` — desktop only.",
-      "wireframe": "wireframes/textfield-customtextfieldbasedondecorationbox.svg",
-      "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
-      "sourceModule": ":catalog",
-      "bodyLine": 473,
-      "sourceDirectory": "catalog",
-      "sourceFunction": "CustomTextFieldBasedOnDecorationBoxPreview"
     },
     {
       "componentId": "TextField/OutlinedTextFieldWithInitialValueAndSelection",
@@ -38660,7 +39044,7 @@
       "wireframe": "wireframes/textfield-outlinedtextfieldwithinitialvalueandselection.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1057,
+      "bodyLine": 1073,
       "sourceDirectory": "catalog",
       "sourceFunction": "OutlinedTextFieldWithInitialValueAndSelectionPreview"
     },
@@ -38719,7 +39103,7 @@
       "wireframe": "wireframes/textfield-passwordtextfield.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1117,
+      "bodyLine": 1133,
       "sourceDirectory": "catalog",
       "sourceFunction": "PasswordTextFieldPreview"
     },
@@ -38790,7 +39174,7 @@
       "wireframe": "wireframes/textfield-simpleoutlinedtextfieldsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1417,
+      "bodyLine": 1457,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleOutlinedTextFieldSamplePreview"
     },
@@ -38828,7 +39212,7 @@
       "wireframe": "wireframes/textfield-simpletextfieldsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1465,
+      "bodyLine": 1505,
       "sourceDirectory": "catalog",
       "sourceFunction": "SimpleTextFieldSamplePreview"
     },
@@ -38866,7 +39250,7 @@
       "wireframe": "wireframes/textfield-textarea.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1597,
+      "bodyLine": 1645,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextAreaPreview"
     },
@@ -38904,7 +39288,7 @@
       "wireframe": "wireframes/textfield-textfieldwitherrorstate.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1621,
+      "bodyLine": 1669,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithErrorStatePreview"
     },
@@ -38958,7 +39342,7 @@
       "wireframe": "wireframes/textfield-textfieldwithhelpermessage.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1625,
+      "bodyLine": 1673,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithHelperMessagePreview"
     },
@@ -38996,7 +39380,7 @@
       "wireframe": "wireframes/textfield-textfieldwithhidekeyboardonimeaction.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1629,
+      "bodyLine": 1677,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithHideKeyboardOnImeActionPreview"
     },
@@ -39055,7 +39439,7 @@
       "wireframe": "wireframes/textfield-textfieldwithicons.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1637,
+      "bodyLine": 1685,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithIconsPreview"
     },
@@ -39093,7 +39477,7 @@
       "wireframe": "wireframes/textfield-textfieldwithinitialvalueandselection.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1641,
+      "bodyLine": 1689,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithInitialValueAndSelectionPreview"
     },
@@ -39131,7 +39515,7 @@
       "wireframe": "wireframes/textfield-textfieldwithplaceholder.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1645,
+      "bodyLine": 1693,
       "sourceDirectory": "catalog",
       "sourceFunction": "TextFieldWithPlaceholderPreview"
     },
@@ -39202,7 +39586,7 @@
       "wireframe": "wireframes/theme-materialthemesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 917,
+      "bodyLine": 929,
       "sourceDirectory": "catalog",
       "sourceFunction": "MaterialThemeSamplePreview"
     },
@@ -39241,7 +39625,7 @@
       "wireframe": "wireframes/theme-themecolorsample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1689,
+      "bodyLine": 1737,
       "sourceDirectory": "catalog",
       "sourceFunction": "ThemeColorSamplePreview"
     },
@@ -39280,7 +39664,7 @@
       "wireframe": "wireframes/theme-themetextstylesample.svg",
       "sourceFile": "src/main/kotlin/ee/schimke/composeuisamples/SamplePreviews.kt",
       "sourceModule": ":catalog",
-      "bodyLine": 1693,
+      "bodyLine": 1741,
       "sourceDirectory": "catalog",
       "sourceFunction": "ThemeTextStyleSamplePreview"
     }
@@ -39312,7 +39696,7 @@
     "androidx.compose.material:material"
   ],
   "renderer": "compose-preview 2.86.0",
-  "generatedAt": "2026-12-14T07:01:52.704Z",
+  "generatedAt": "2026-12-20T09:02:57.991Z",
   "display": {
     "role": "samples"
   },

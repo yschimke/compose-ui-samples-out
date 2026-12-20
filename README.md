@@ -38,15 +38,15 @@ customising the live render are two ends of one workflow.
 
 | | |
 | --- | --- |
-| Components | **638** |
-| Rendered images (PNG) | **1085** |
-| Editable wireframes (SVG) | **567** |
-| Editable design vectors (figma-svg) | **622** |
+| Components | **636** |
+| Rendered images (PNG) | **1099** |
+| Editable wireframes (SVG) | **565** |
+| Editable design vectors (figma-svg) | **620** |
 | Components with a11y greenlines | **111** |
 | Library | `org.jetbrains.compose.foundation:foundation`<br>`androidx.compose.foundation:foundation`<br>`org.jetbrains.compose.foundation:foundation-layout`<br>`androidx.compose.foundation:foundation-layout`<br>`org.jetbrains.compose.ui:ui`<br>`androidx.compose.ui:ui`<br>`org.jetbrains.compose.ui:ui-graphics`<br>`androidx.compose.ui:ui-graphics`<br>`org.jetbrains.compose.ui:ui-text`<br>`androidx.compose.ui:ui-text`<br>`org.jetbrains.compose.ui:ui-unit`<br>`androidx.compose.ui:ui-unit`<br>`org.jetbrains.compose.animation:animation`<br>`androidx.compose.animation:animation`<br>`org.jetbrains.compose.animation:animation-core`<br>`androidx.compose.animation:animation-core`<br>`org.jetbrains.compose.animation:animation-graphics`<br>`androidx.compose.animation:animation-graphics`<br>`org.jetbrains.compose.runtime:runtime`<br>`androidx.compose.runtime:runtime`<br>`org.jetbrains.compose.runtime:runtime-saveable`<br>`androidx.compose.runtime:runtime-saveable`<br>`org.jetbrains.compose.material:material`<br>`androidx.compose.material:material` |
 | Renderer | compose-preview 2.86.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-14 |
+| Generated | 2026-12-20 |
 
 ## Components by group
 
@@ -58,9 +58,9 @@ customising the live render are two ends of one workflow.
 | SizeModifier | 17 |
 | Focus | 14 |
 | Modifier | 14 |
-| TextField | 13 |
 | PolygonShape | 12 |
 | SharedTransition | 11 |
+| TextField | 11 |
 | DragGestureDetector | 10 |
 | LazyDsl | 10 |
 | Pager | 10 |
