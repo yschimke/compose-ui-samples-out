@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "17afcd82e0a4dad80b4ac2a18665c63103e759fb",
+    "generatedFrom": "b7dd51acd44bd477415de513179b90c86952b59d",
     "previews": {
         "catalog-android/ee.schimke.composeuisamples.android.AndroidSamplePreviewsKt.AVColumnScopeWithMutableTransitionStateAndroidPreview": {
             "path": "renders/catalog-android/AVColumnScopeWithMutableTransitionStateAndroidPreview-51c95e12.png",
@@ -11831,6 +11831,13 @@
             "path": "renders/catalog/BackdropScaffoldSamplePreview-c343a7c9.png",
             "versions": [
                 {
+                    "blob": "531171aebff9752e71fa58f57dc7e13f029255ce",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "49b9a997406ad1bf05c82b90146458334c611946",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -11838,7 +11845,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -12320,6 +12327,13 @@
             "path": "renders/catalog/BottomDrawerSamplePreview-6ce81bd4.png",
             "versions": [
                 {
+                    "blob": "8e534cce38cf73ef99505aad19d9faf3fd1bb7fd",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "6297d8dd9001ad4785bac515322e83ed8996d6f8",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -12334,7 +12348,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -12387,6 +12401,13 @@
             "path": "renders/catalog/BottomSheetScaffoldSamplePreview-f5384581.png",
             "versions": [
                 {
+                    "blob": "356cdbb9fa3d2ff872b77dac0033ad665ddac2c3",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "fd23424fbb8364b4dcfdc4c5b2dbd90c2a430bd0",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -12394,13 +12415,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.BottomSheetScaffoldWithDrawerSamplePreview": {
             "path": "renders/catalog/BottomSheetScaffoldWithDrawerSamplePreview-ab5264a9.png",
             "versions": [
+                {
+                    "blob": "fdebfaba8ffe32dc7f35f2fe2eb8189f577b75cb",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "9e880fdacb7f6669201ea8154f0be2ebfc8cc725",
                     "commit": "17afcd82e0a4dad80b4ac2a18665c63103e759fb",
@@ -12409,7 +12437,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -12476,6 +12504,13 @@
             "path": "renders/catalog/ButtonSamplePreview-da0b7040.png",
             "versions": [
                 {
+                    "blob": "ceaf250d2ea49e0f8e60eff14f4c5946221fd93b",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "c6aa873082ace1934a9d6fcd823be59b7bdc677a",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -12483,13 +12518,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ButtonWithIconSamplePreview": {
             "path": "renders/catalog/ButtonWithIconSamplePreview-381a7df6.png",
             "versions": [
+                {
+                    "blob": "c7a7c0089c29b035e95b2a8ea7cc737b781b7077",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "c1d265ed2b465aeb55a07fbb13204a557ce4adc2",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
@@ -12498,7 +12540,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -12676,6 +12718,13 @@
             "path": "renders/catalog/CardSamplePreview-72a750bc.png",
             "versions": [
                 {
+                    "blob": "c0ed7550ecd8296a014935e2a9427d67d10a19f8",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "099e5e5fe29eca80f01b6a1f9c1b38f432d82bcd",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -12683,7 +12732,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -12853,6 +12902,13 @@
             "path": "renders/catalog/ClickableCardSamplePreview-cc1376b5.png",
             "versions": [
                 {
+                    "blob": "d8fa1421a0e2389b9627d7a9d6f6abb4880041ae",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "ec6fb5fbcc24493c3adae4809c1aeb55c0098adb",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -12860,13 +12916,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ClickableListItemsPreview": {
             "path": "renders/catalog/ClickableListItemsPreview-4347a333.png",
             "versions": [
+                {
+                    "blob": "e5a3341dc8ac59188ba2213c7717de9e15028c9d",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "0139441372a49aea282e94c53f5a8363d4b99127",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
@@ -12882,7 +12945,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -13322,21 +13385,6 @@
             "unstable": false,
             "flapCount": 0
         },
-        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomOutlinedTextFieldBasedOnDecorationBoxPreview": {
-            "path": "renders/catalog/CustomOutlinedTextFieldBasedOnDecorationBoxPreview-c1a90930.png",
-            "versions": [
-                {
-                    "blob": "7f7063ba66e36845269497bf0099ae4ab18c6973",
-                    "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
-                    "date": "2026-11-06T10:50:10Z",
-                    "sourceSha": "20a0cd4f",
-                    "commits": 1
-                }
-            ],
-            "observations": 1,
-            "unstable": false,
-            "flapCount": 0
-        },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomPageSizeSamplePreview": {
             "path": "renders/catalog/CustomPageSizeSamplePreview-31a63552.png",
             "versions": [
@@ -13356,6 +13404,21 @@
                 }
             ],
             "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomPolygonShapeSamplePreview": {
+            "path": "renders/catalog/CustomPolygonShapeSamplePreview-70031ebe.png",
+            "versions": [
+                {
+                    "blob": "b412357fadbd300c7f73b518122612778cb5fee8",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
             "unstable": false,
             "flapCount": 0
         },
@@ -13379,21 +13442,6 @@
             "versions": [
                 {
                     "blob": "bd01926438efcc452601dc179e9ac6512a671cd8",
-                    "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
-                    "date": "2026-11-06T10:50:10Z",
-                    "sourceSha": "20a0cd4f",
-                    "commits": 1
-                }
-            ],
-            "observations": 1,
-            "unstable": false,
-            "flapCount": 0
-        },
-        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.CustomTextFieldBasedOnDecorationBoxPreview": {
-            "path": "renders/catalog/CustomTextFieldBasedOnDecorationBoxPreview-44a77dfa.png",
-            "versions": [
-                {
-                    "blob": "2078b22ff1a02d3fbb68ca9abc71a9f0083ad0f9",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
                     "sourceSha": "20a0cd4f",
@@ -13549,6 +13597,13 @@
             "path": "renders/catalog/DelegatedStateSamplePreview-f4c93513.png",
             "versions": [
                 {
+                    "blob": "75d950d90b38da49de7174ad2f9b74c3f4785b20",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "2a86c5e9f2ea79684180957abdf51874a661a78a",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -13556,7 +13611,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -13579,6 +13634,13 @@
             "path": "renders/catalog/DestructuredStateSamplePreview-5a855b78.png",
             "versions": [
                 {
+                    "blob": "75d950d90b38da49de7174ad2f9b74c3f4785b20",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "2a86c5e9f2ea79684180957abdf51874a661a78a",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -13586,7 +13648,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -13708,6 +13770,21 @@
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
                     "sourceSha": "20a0cd4f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.DirectionalPolygonShapeSamplePreview": {
+            "path": "renders/catalog/DirectionalPolygonShapeSamplePreview-c19ff71e.png",
+            "versions": [
+                {
+                    "blob": "3a02d65bb112d3414cefa6e6e44c0af189c35abf",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
                     "commits": 1
                 }
             ],
@@ -14337,6 +14414,13 @@
             "path": "renders/catalog/FluidExtendedFabPreview-721e07a8.png",
             "versions": [
                 {
+                    "blob": "036e43b3cb806bfefaf4f18a4c7455c5779e816a",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "39e0dfaa56dc59923e585074f76148fb5ffe7816",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -14344,7 +14428,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -14508,6 +14592,13 @@
             "path": "renders/catalog/GestureAnimationSamplePreview-a0080720.png",
             "versions": [
                 {
+                    "blob": "ac6501477400daadcc577f9fef6abe0b1dc42169",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "b7038f6179adccf9a795dfdf457362644e2f3b61",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -14522,7 +14613,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -15241,6 +15332,36 @@
             "unstable": false,
             "flapCount": 0
         },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LazyListCacheWindowSamplePreview": {
+            "path": "renders/catalog/LazyListCacheWindowSamplePreview-afbe3e12.png",
+            "versions": [
+                {
+                    "blob": "4cfcebe6b0b5ea95b70da7737b3407c02fd23df6",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LazyListPrefetchStrategyMigrationSamplePreview": {
+            "path": "renders/catalog/LazyListPrefetchStrategyMigrationSamplePreview-72cb5b56.png",
+            "versions": [
+                {
+                    "blob": "4cfcebe6b0b5ea95b70da7737b3407c02fd23df6",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LazyRowSamplePreview": {
             "path": "renders/catalog/LazyRowSamplePreview-c94ab535.png",
             "versions": [
@@ -15264,6 +15385,21 @@
                     "commit": "17afcd82e0a4dad80b4ac2a18665c63103e759fb",
                     "date": "2026-11-07T12:16:05Z",
                     "sourceSha": "1f5621b7",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.LineHeightStylePerLineSamplePreview": {
+            "path": "renders/catalog/LineHeightStylePerLineSamplePreview-f02edb12.png",
+            "versions": [
+                {
+                    "blob": "64bb8fa651b06e1ea5ba818fbbf7583984e7eb87",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
                     "commits": 1
                 }
             ],
@@ -15423,6 +15559,13 @@
             "path": "renders/catalog/MaterialThemeSamplePreview-5c7dee53.png",
             "versions": [
                 {
+                    "blob": "3100ff43171605647bb7d52c553dda94d98e8f7b",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "2a19d0c15931c359336906d97657ef92b4dcd2c9",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -15430,7 +15573,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -15519,6 +15662,13 @@
             "path": "renders/catalog/ModalBottomSheetSamplePreview-5e43365d.png",
             "versions": [
                 {
+                    "blob": "fd4c96bffd8c2fd19221dca89cd4d4816672852a",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "50670ce4f794622bfe1cf0487f4b5887bf76f830",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -15526,13 +15676,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ModalDrawerSamplePreview": {
             "path": "renders/catalog/ModalDrawerSamplePreview-5298b4c1.png",
             "versions": [
+                {
+                    "blob": "b3be4d2b3e72a19c2d8530d41a4627a3bd7df337",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "729f4c94126afbadfd945a2515f1f953a71615b8",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
@@ -15548,7 +15705,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -15710,6 +15867,21 @@
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
                     "sourceSha": "20a0cd4f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.MorphPolygonShapeSamplePreview": {
+            "path": "renders/catalog/MorphPolygonShapeSamplePreview-480e7ddc.png",
+            "versions": [
+                {
+                    "blob": "5b390ef7a67e63ed5c574f0b458335072953aa1b",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
                     "commits": 1
                 }
             ],
@@ -16361,6 +16533,21 @@
             "unstable": false,
             "flapCount": 0
         },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PillStarPolygonShapeSamplePreview": {
+            "path": "renders/catalog/PillStarPolygonShapeSamplePreview-977d916b.png",
+            "versions": [
+                {
+                    "blob": "3a4ac0c08536d2ec7f7ac0cfb6b4c4ab1dca0fc2",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PinCodeEntryRowSamplePreview": {
             "path": "renders/catalog/PinCodeEntryRowSamplePreview-58dc63bd.png",
             "versions": [
@@ -16428,6 +16615,36 @@
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
                     "sourceSha": "20a0cd4f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PolygonShapeSamplePreview": {
+            "path": "renders/catalog/PolygonShapeSamplePreview-f509f76c.png",
+            "versions": [
+                {
+                    "blob": "a4872503e1569db09e106aa28694dfbd1fd086e5",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.PolygonShapeWithRoundingFractionSamplePreview": {
+            "path": "renders/catalog/PolygonShapeWithRoundingFractionSamplePreview-88ec2836.png",
+            "versions": [
+                {
+                    "blob": "424dd3ffce843ae7d76175e87fd4d7aaefc6a902",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
                     "commits": 1
                 }
             ],
@@ -16528,6 +16745,13 @@
             "path": "renders/catalog/RangeSliderSamplePreview-80f3f738.png",
             "versions": [
                 {
+                    "blob": "e1a9dd204efa63f75616149ae38324189ce8806c",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "d734cb030e7d243170bc066d620eb71c55b22aca",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -16542,7 +16766,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -16718,6 +16942,36 @@
             "unstable": false,
             "flapCount": 0
         },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.RoundedCornerShapeToPolygonShapeSamplePreview": {
+            "path": "renders/catalog/RoundedCornerShapeToPolygonShapeSamplePreview-bea2bf5a.png",
+            "versions": [
+                {
+                    "blob": "50830ebbdf486afc244dfc417c5ed69cabd46d82",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.RuntimeTransformedPolygonShapeSamplePreview": {
+            "path": "renders/catalog/RuntimeTransformedPolygonShapeSamplePreview-3426c7e7.png",
+            "versions": [
+                {
+                    "blob": "ec95fd44995ee8b5e84aa5ddab8cf28ba097a48d",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SameWidthBoxesPreview": {
             "path": "renders/catalog/SameWidthBoxesPreview-5b282f7c.png",
             "versions": [
@@ -16788,6 +17042,13 @@
             "path": "renders/catalog/ScaffoldWithCoroutinesSnackbarPreview-b59a8749.png",
             "versions": [
                 {
+                    "blob": "f11a5c20d6c6762f4303cd8c07533976b9e28796",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "a3023afee1152b17abb69a44f572995ef5fcfede",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -16802,13 +17063,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaffoldWithCustomSnackbarPreview": {
             "path": "renders/catalog/ScaffoldWithCustomSnackbarPreview-71bd737a.png",
             "versions": [
+                {
+                    "blob": "8b51e7ba6c5bcffe95409a79f9ffab9667043d0c",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "971e13720cf4fcc022f96dd35ef478e8a8a380a1",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
@@ -16824,13 +17092,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaffoldWithSimpleSnackbarPreview": {
             "path": "renders/catalog/ScaffoldWithSimpleSnackbarPreview-1cf8a7c8.png",
             "versions": [
+                {
+                    "blob": "cf7767b1461a725b14ea21901c8653360029254a",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "2d2bb68a7c05ddd20b5f096c2c455a4cf8591115",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
@@ -16846,7 +17121,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -16891,6 +17166,21 @@
                 }
             ],
             "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.ScaledToFitPolygonShapeSamplePreview": {
+            "path": "renders/catalog/ScaledToFitPolygonShapeSamplePreview-7fda2f4e.png",
+            "versions": [
+                {
+                    "blob": "83df9c7078047578a895a6db9d3ddf5a4d69fa1e",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
             "unstable": false,
             "flapCount": 0
         },
@@ -17305,6 +17595,13 @@
             "path": "renders/catalog/SimpleExtendedFabNoIconPreview-e195ac43.png",
             "versions": [
                 {
+                    "blob": "b0526a0075089cae0f2ad8126b883d373cd71f79",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "01cc1edd508423baa45e295c249ecc0c13352617",
                     "commit": "17afcd82e0a4dad80b4ac2a18665c63103e759fb",
                     "date": "2026-11-07T12:16:05Z",
@@ -17312,13 +17609,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleExtendedFabWithIconPreview": {
             "path": "renders/catalog/SimpleExtendedFabWithIconPreview-4c594060.png",
             "versions": [
+                {
+                    "blob": "c5e0cc4648e61bc39fc5cc761a57ccbb326a9303",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "e3d3211971436ec7ff559afcc0a11aa9f341c159",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
@@ -17327,13 +17631,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.SimpleFabPreview": {
             "path": "renders/catalog/SimpleFabPreview-52d480dc.png",
             "versions": [
+                {
+                    "blob": "3b5a72dff064453650bd215bddeabbd4d17e18ab",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "fbc2f6acf7a14421a0189b63418cb22caf4d21da",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
@@ -17342,7 +17653,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -17809,6 +18120,13 @@
             "path": "renders/catalog/SimpleScaffoldWithTopBarPreview-abc6eb3e.png",
             "versions": [
                 {
+                    "blob": "2239f0ef846a988d7c1aaef0bbfff19de31249f2",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "4d3c9ab9b36f2c4ae4e372f2162d8703ef1b4848",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -17823,7 +18141,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -17861,6 +18179,13 @@
             "path": "renders/catalog/SimpleStateSamplePreview-893d7666.png",
             "versions": [
                 {
+                    "blob": "75d950d90b38da49de7174ad2f9b74c3f4785b20",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "2a86c5e9f2ea79684180957abdf51874a661a78a",
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
@@ -17868,7 +18193,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -18010,6 +18335,13 @@
             "path": "renders/catalog/SliderSamplePreview-49b80b1b.png",
             "versions": [
                 {
+                    "blob": "c2d15238b73548ebd9995269c278f46e5b7fc142",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "4b3577acd09c8f09c1fb24d7c1d1bace25cc3e84",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -18024,7 +18356,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -18227,9 +18559,31 @@
             "unstable": false,
             "flapCount": 0
         },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StarPolygonShapeSamplePreview": {
+            "path": "renders/catalog/StarPolygonShapeSamplePreview-f15a63b7.png",
+            "versions": [
+                {
+                    "blob": "4c907edfff4bd5d9ae41281a32888006a2ebdbe1",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StepRangeSliderSamplePreview": {
             "path": "renders/catalog/StepRangeSliderSamplePreview-6dc69192.png",
             "versions": [
+                {
+                    "blob": "be51dcf87de8510ea13d1ac21b890f02ee1b28c0",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "81daf6e6c9427d91e4b7ca310ec3bfd39a441ed9",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
@@ -18245,13 +18599,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.StepsSliderSamplePreview": {
             "path": "renders/catalog/StepsSliderSamplePreview-20c4dc3d.png",
             "versions": [
+                {
+                    "blob": "46e2fdc1319bcc234c63df4bc76fdebfa6043921",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
                 {
                     "blob": "26b7e44675885f89c906a212d0b54e408730f8e5",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
@@ -18267,7 +18628,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -18439,6 +18800,13 @@
             "path": "renders/catalog/SwitchSamplePreview-36930253.png",
             "versions": [
                 {
+                    "blob": "5baac8f2b5a1fd0a3f81ea71c12e3af8d323575b",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                },
+                {
                     "blob": "103f4fa0dd6729a5dc521b0bff7e36af02320327",
                     "commit": "e8686c3cf1f232e592b483c281ede1c6a47dbe62",
                     "date": "2026-11-07T11:47:05Z",
@@ -18453,7 +18821,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -18465,6 +18833,21 @@
                     "commit": "2d1135c61a42ba4ac7d36b159457dc235dc2419a",
                     "date": "2026-11-06T10:50:10Z",
                     "sourceSha": "20a0cd4f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TaskDispatchersSamplePreview": {
+            "path": "renders/catalog/TaskDispatchersSamplePreview-49c00ac7.png",
+            "versions": [
+                {
+                    "blob": "aa4acff27fb30ac339e50ccf656504bf2a720ad9",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
                     "commits": 1
                 }
             ],
@@ -19108,6 +19491,21 @@
             "unstable": false,
             "flapCount": 0
         },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TransformedPolygonShapeSamplePreview": {
+            "path": "renders/catalog/TransformedPolygonShapeSamplePreview-db3c2034.png",
+            "versions": [
+                {
+                    "blob": "3277d821db503f59abe08922f5fd09b14e0b0333",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.TriStateCheckboxSamplePreview": {
             "path": "renders/catalog/TriStateCheckboxSamplePreview-39dd1a89.png",
             "versions": [
@@ -19182,6 +19580,21 @@
                     "commit": "17afcd82e0a4dad80b4ac2a18665c63103e759fb",
                     "date": "2026-11-07T12:16:05Z",
                     "sourceSha": "1f5621b7",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.composeuisamples.SamplePreviewsKt.UnitSpacePolygonShapeSamplePreview": {
+            "path": "renders/catalog/UnitSpacePolygonShapeSamplePreview-d9cc3bb9.png",
+            "versions": [
+                {
+                    "blob": "173a68faaf2965482daf3d0f428b87f9cf0e48d9",
+                    "commit": "b7dd51acd44bd477415de513179b90c86952b59d",
+                    "date": "2026-12-20T08:53:20Z",
+                    "sourceSha": "b152555f",
                     "commits": 1
                 }
             ],
