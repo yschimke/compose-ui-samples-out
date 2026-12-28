@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T06:49:00.707Z",
+  "generatedAt": "2026-12-28T06:52:47.040Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ui-samples",
     "ref": "main",
     "events": [
+      {
+        "sha": "93b9ce7ac3a3beb2762444011da9411239dbde88",
+        "subject": "ci: download Maven Central artifacts through the shared mirror (#8)",
+        "at": "2026-12-26T13:40:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "b152555ff520996b8decc0cb9483e589bd774ec1",
         "subject": "feat: update Compose Multiplatform and desktop samples to 1.13.0 (#7)",

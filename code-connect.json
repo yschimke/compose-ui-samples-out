@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":catalog"
   },
-  "generatedAt": "2026-12-21T06:48:42.495Z",
+  "generatedAt": "2026-12-28T06:52:30.869Z",
   "mappings": [
     {
       "componentId": "AnchoredDraggable/AnchoredDraggableAnchorsFromCompositionSample",
